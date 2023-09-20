@@ -16,5 +16,6 @@ Total time: 45 minutes
 * Decided on the name of our group
 * Familiarized with how to use GitHub Wiki
 * Decided to meet weekly on Sundays
+* Split the tasks for Sprint 1
 
 Total time: 1h30 min
