@@ -15,5 +15,6 @@ Total time: 45 minutes
 * Decided to have pairs work on complete tasks, which would require knowledge of frontend and backend
 * Decided on the name of our group
 * Familiarized with how to use GitHub Wiki
+* Decided to meet weekly on Sundays
 
-Total time: 45 minutes
+Total time: 1h30 min
