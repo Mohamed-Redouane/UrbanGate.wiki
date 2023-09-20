@@ -1,4 +1,4 @@
-# Team Meeting 1 (in Person) 
+# Meeting 1 (in Person) 
 > (September 14, 2023)
 * Formed the team
 * Discussed/decided on the technologies to be used, MERN stack
@@ -8,7 +8,7 @@
 
 Total time: 45 minutes
 
-# Team Meeting 2 (Online)
+# Meeting 2 (Online)
 > (September 19, 2023)
 * Reviewed and discussed the requirements of the project
 * Decided on pair programming (2)
