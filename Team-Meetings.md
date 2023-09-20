@@ -1,9 +1,19 @@
-# Team Meeting 1 
+# Team Meeting 1 (in Person) 
 > (September 14, 2023)
 * Formed the team
 * Discussed/decided on the technologies to be used, MERN stack
 * Exchanged contact information
 * Made a GitHub repository and added all members and the TA
 * Made a Discord server in order to communicate online
+
+Total time: 45 minutes
+
+# Team Meeting 2 (Online)
+> (September 19, 2023)
+* Reviewed and discussed the requirements of the project
+* Decided on pair programming (2)
+* Decided to have pairs work on complete tasks, which would require knowledge of frontend and backend
+* Decided on the name of our group
+* Familiarized with how to use GitHub Wiki
 
 Total time: 45 minutes
