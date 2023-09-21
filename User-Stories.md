@@ -8,7 +8,7 @@ As a buyer and/or a renter, I want to search for relevant properties based on sp
 
 
 # CRUD operations on properties
-As a real estate broker, I want to be able to seamlessly list and manage properties on behalf of my clients, so that I can simplify the real-estate workflow and efficiently manage the selling process of the properties. I can create property listings and add a description with relevant details to the property. I can edit property listings to update information regarding property. I can delete property listings that are no longer available or mark them as sold. I can view a list of all my listed properties.
+As a real estate broker, I want to be able to seamlessly list and manage properties on behalf of my clients, so that I can simplify the real-estate workflow and efficiently manage the selling process of the properties. I want to be able to create property listings and add a description with relevant details to the property. I want to be able to edit property listings so that I can update information regarding the property. After listing my properties I want to be able to view all my listings and read the descriptions. I also want to be able to delete the property listings that are no longer available.
 
 # CRUD operations on brokers
 As an admin, 
