@@ -3,7 +3,7 @@
 # Task Breakdown
 
 List of tasks to do for the project:
-
+* Authentication and authorization System  
 * Home Page / User Interface
 * User Account
 * Implement Search Criteria
