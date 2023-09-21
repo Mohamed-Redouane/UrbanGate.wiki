@@ -8,7 +8,7 @@ As a buyer/renter/broker/admin, I want to setup an account so that I can include
 # Search for properties
 As a buyer and/or a renter, I want to search for relevant properties based on specific criteria so that I can filter the best-fitted properties for my needs. 
 * Home Page
-* Search bar
+* Search Bar
 * Filter based on location, number of beds/baths, price range, living and lot area dimensions and building type. 
 
 # Requests for visits for properties
