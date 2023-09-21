@@ -2,7 +2,7 @@
 
 # Task Breakdown
 
-List of tasks to do for the Project:
+List of tasks to do for the project:
 
 * Home Page / User Interface
 * User Account
