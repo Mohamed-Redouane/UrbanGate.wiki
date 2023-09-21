@@ -12,5 +12,5 @@ List of tasks to do for the project:
 * Offer submission / Offer Management
 * CRUD operations on brokers
 * CRUD operations on properties
-* Matching Properties
+
 
