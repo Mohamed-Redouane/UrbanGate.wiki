@@ -3,7 +3,7 @@ As a buyer/renter/broker/admin, I want to setup an account so that I can include
 * I want the ability to set my name so I can be identified.
 * I want the ability to set a password for security.
 * I want the ability to set my email so I can be contacted.
-The ability to modify this information if necessary. 
+* The ability to modify this information if necessary. 
 
 # Search for properties
 As a buyer and/or a renter, I want to search for relevant properties based on specific criteria so that I can filter the best-fitted properties for my needs. 
