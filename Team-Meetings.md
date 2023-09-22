@@ -21,3 +21,12 @@ Total time: 45 minutes
 * Split the tasks for Sprint 1
 
 Total time: 1h30 min
+
+# Meeting 3 (in Person) 
+> _(September 21, 2023)_ <br>
+> _All members present_
+* Asked questions and clarifications to the TA regarding the GitHub Page, task breakdown and user stories. 
+* Discussed in group about the user stories written individually and how they could be improved. 
+* Discussed and worked on the task breakdown together for 2 user stories. 
+* Discussed about the design of features we want to implement. 
+* Continued the README file.
