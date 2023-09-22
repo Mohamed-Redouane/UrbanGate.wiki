@@ -5,11 +5,23 @@ As a buyer/renter/broker/admin, I want to setup an account so that I can include
 * I want the ability to set my email so I can be contacted.
 * The ability to modify this information if necessary. 
 
+Task Breakdown: 
+* Sign up / Sign in button
+* Hash password when logging in / requirements for password
+* Form to fill in (email, password, full name)
+* Three buttons for type of user created
+* When creating an account, it will also create of an object in the database 
+
 # Search for properties
-As a buyer and/or a renter, I want to search for relevant properties based on specific criteria so that I can filter the best-fitted properties for my needs. 
-* I want to be able to look through the whole database of the properties in the home page.
-* I want to be able to look certain properties via a search bar.
-* I want based on location, number of beds/baths, price range, living and lot area dimensions and building type. 
+As a buyer and/or a renter, I want to search for relevant properties based on specific criteria such as location, number of beds/baths, price range, living and lot area dimensions and building type so that I can filter the best-fitted properties for my needs. 
+
+Task Breakdown: 
+* Display the properties in the home page according to user type
+* Navigation bar with filter buttons
+* For Sale / For Rent page
+* Search Bar according to location 
+* When clicking on a property, another page with more details pops up
+
 
 # Requests for visits for properties
 
