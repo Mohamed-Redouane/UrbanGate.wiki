@@ -1,5 +1,7 @@
 # Managing accounts
 As a buyer/renter/broker/admin, I want to setup an account so that I can include all my information so that I can be easily communicated with in order to conduct my business adequately. 
+
+Acceptance Criteria:
 * I want the ability to set my name so I can be identified.
 * I want the ability to set a password for security.
 * I want the ability to set my email so I can be contacted.
@@ -10,31 +12,53 @@ Task Breakdown:
 * Hash password when logging in / requirements for password
 * Form to fill in (email, password, full name)
 * Three buttons for type of user created
-* When creating an account, it will also create of an object in the database 
+* When creating an account, it will also create an object in the database 
+
+--------------------------------------------------------------------------
 
 # Search for properties
 As a buyer and/or a renter, I want to search for relevant properties based on specific criteria such as location, number of beds/baths, price range, living and lot area dimensions and building type so that I can filter the best-fitted properties for my needs. 
+
+Acceptance Criteria:
+* I want to be able to look at a complete collection of houses that are on sale/for rent.
+* I want the ability to look and filter these properties according to the attributes I select  
 
 Task Breakdown: 
 * Display the properties in the home page according to user type
 * Navigation bar with filter buttons
 * For Sale / For Rent page
 * Search Bar according to location 
-* When clicking on a property, another page with more details pops up
+
+--------------------------------------------------------------------------
 
 
 # Requests for visits for properties
+As a home buyer/renter, I want to be able to click on a particular building and request a visit at an available date that suits me
 
+Acceptance criteria:
+* I want to click on the request button and have a date system with available dates appear
+* I want to be able to choose a date and submit my request to a broker 
+
+Task Breakdown:
+* When clicking on a property, another page with more details like more images, price, mortgage calculator (including a request button) pops up 
+* When the button is clicked, a date system appears and user should be able to click on a date and submit
+* Once clicked, the broker should be informed of the request
+
+--------------------------------------------------------------------------
 
 # CRUD operations on properties
 As a real estate broker, I want to be able to seamlessly list and manage properties on behalf of my clients, so that I can simplify the real-estate workflow and efficiently manage the selling process of the properties. 
+
 * I want to be able to create property listings and add a description with relevant details to the property. 
 * I want to be able to edit property listings so that I can update information regarding the property. 
 * After listing my properties I want to be able to view all my listings and read the descriptions. 
 * I want to be able to delete the property listings that are no longer available.
 
+--------------------------------------------------------------------------
+
 # CRUD operations on brokers
 As an admin, I want to be able to manage the broker accounts so that I can properly moderate the system's users to insure security and a pleasant user experience.
+
 * I want to be able to create broker accounts. 
 * Read a list of existing broker accounts so that I can have an overview of all brokers. 
 * I want to be able to update the information of broker accounts in the case that a change of status or details is needed. 
