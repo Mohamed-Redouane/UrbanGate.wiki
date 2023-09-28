@@ -10,8 +10,9 @@ Acceptance Criteria:
 
 Task Breakdown: 
 * Sign up / Sign in button in Accounts page
-* Hash password when logging in / requirements for password
+* New page appears to sign in / sign up when Sign up / Sign in button is clicked.
 * Form to fill in (email, password, full name)
+* Hash password when logging in / requirements for password
 * Three buttons for type of user created
 * When creating an account, it will also create an object in the database 
 
