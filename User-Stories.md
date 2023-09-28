@@ -8,7 +8,7 @@ Acceptance Criteria:
 * The ability to modify this information if necessary. 
 
 Task Breakdown: 
-* Sign up / Sign in button
+* Sign up / Sign in button in Accounts page
 * Hash password when logging in / requirements for password
 * Form to fill in (email, password, full name)
 * Three buttons for type of user created
@@ -24,10 +24,8 @@ Acceptance Criteria:
 * I want the ability to look and filter these properties according to the attributes I select  
 
 Task Breakdown: 
-* Display the properties in the home page according to user type
-* Navigation bar with filter buttons
-* For Sale / For Rent page
-* Search Bar according to location 
+* By default, for the "buy house" and the "rent house" pages, they display all the available houses
+* There will be a filter check option at the top
 
 --------------------------------------------------------------------------
 
