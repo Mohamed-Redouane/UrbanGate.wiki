@@ -10,11 +10,14 @@ Acceptance Criteria:
 
 Task Breakdown: 
 * Sign up / Sign in button in Accounts page
-* New page appears to sign in / sign up when Sign up / Sign in button is clicked.
-* Form to fill in (email, password, full name)
-* Hash password when logging in / requirements for password
-* Three buttons for type of user created
-* When creating an account, it will also create an object in the database 
+* New page appears to sign in when Sign up / Sign in button is clicked.
+* Form to fill in if account already exists (email, password).
+* Create a button to sign up. 
+* Form to fill in for sign up (email, password, full name, three buttons for type of user created).
+* Hash password when logging in / requirements for password.
+* Look if username/password matches a user in the database.
+* Display message if username/password incorrect.
+* When creating an account, it will also create an object in the database .
 
 --------------------------------------------------------------------------
 
