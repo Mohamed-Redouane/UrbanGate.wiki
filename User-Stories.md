@@ -29,15 +29,17 @@ Acceptance Criteria:
 * I want the ability to look and filter these properties according to the attributes I select  
 
 Task Breakdown: 
-* Create the templates for each property
-* Display all the available properties
+* Create the little square templates for each property for the home page
 * Find the filtered properties in the database
 * Price filtering: Slider
 * Location filtering: Checkboxes
 * Dimensions: Drop down
 * Number of beds/baths: Clicker
 * Type of property: Checkboxes
-
+* Display all the available properties
+* When clicking on a property, another page with more detailed information pops up such as more images, price, mortgage calculator (including a request button).
+* Create template/page for each property including images, price, mortgage calculator, visit request button.
+ 
 --------------------------------------------------------------------------
 
 # Requests for visits for properties
@@ -48,9 +50,11 @@ Acceptance criteria:
 * I want to be able to choose a date and submit my request to a broker 
 
 Task Breakdown:
-* When clicking on a property, another page with more details like more images, price, mortgage calculator (including a request button) pops up 
-* When the button is clicked, a date system appears and user should be able to click on a date and submit
-* Once clicked, the broker should be informed of the request
+* On each property page, create a request visit button. 
+* When the button is clicked, a calendar system appears and user should be able to click on a date and submit.
+* Date is saved in the database. 
+* Request sent to broker.
+* Display visit request on the broker's page.
 
 --------------------------------------------------------------------------
 
@@ -64,9 +68,16 @@ Acceptance criteria:
 * I want to be able to delete the property listings that are no longer available.
 
 Task Breakdown:
-* Have a "create property" button
+* Have a "create property" button on the account page
 * Once clicked, the page will prompt for broker to enter information and pictures of property
-* Have a "edit property" button, which will display information and demonstrate a "delete" button
+* Property information saved in database.
+* Have a "edit property" button, which will display information. 
+* When clicking "edit property" button, changes can be made. 
+* While on the editing property page, a "save"/"cancel" button need to be created. 
+* Clicking on "cancel" button will not save the edits in the database.
+* Clicking on "save" button will save new edited information in the database.
+* Create a "delete" button. 
+* Clicking on "delete" button will erase the property from the database.
 
 --------------------------------------------------------------------------
 
@@ -80,3 +91,5 @@ Acceptance Criteria:
 
 Task Breakdown:
 * Have an "edit brokers" button on account page that can manage/delete broker information 
+* Clicking "edit brokers" leads to a new page.
+* Create "Create broker" button. 
