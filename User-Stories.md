@@ -49,17 +49,26 @@ Task Breakdown:
 # CRUD operations on properties
 As a real estate broker, I want to be able to seamlessly list and manage properties on behalf of my clients, so that I can simplify the real-estate workflow and efficiently manage the selling process of the properties. 
 
+Acceptance criteria:
 * I want to be able to create property listings and add a description with relevant details to the property. 
 * I want to be able to edit property listings so that I can update information regarding the property. 
 * After listing my properties I want to be able to view all my listings and read the descriptions. 
 * I want to be able to delete the property listings that are no longer available.
+
+Task Breakdown:
+* Have a "create property" button
+* Once clicked, the page will prompt for broker to enter information and pictures of property
+* Have a "edit property" button, which will display information and demonstrate a "delete" button
 
 --------------------------------------------------------------------------
 
 # CRUD operations on brokers
 As an admin, I want to be able to manage the broker accounts so that I can properly moderate the system's users to insure security and a pleasant user experience.
 
-* I want to be able to create broker accounts. 
+Acceptance Criteria:
 * Read a list of existing broker accounts so that I can have an overview of all brokers. 
 * I want to be able to update the information of broker accounts in the case that a change of status or details is needed. 
 * I want to be able to delete broker accounts in the case that they conduct business insincerely.
+
+Task Breakdown:
+* Have an "edit brokers" button on account page that can manage/delete broker information 
