@@ -30,3 +30,5 @@ Total time: 1h30 min
 * Discussed and worked on the task breakdown together for 2 user stories. 
 * Discussed about the design of features we want to implement. 
 * Continued the README file.
+
+Total time: 1h30 min
