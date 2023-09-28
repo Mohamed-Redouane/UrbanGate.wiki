@@ -3,9 +3,10 @@ As a buyer/renter/broker/admin, I want to setup an account so that I can include
 
 Acceptance Criteria:
 * I want the ability to set my name so I can be identified.
+* I want the ability to choose if I am a buyer, renter, broker or system administrator.
 * I want the ability to set a password for security.
 * I want the ability to set my email so I can be contacted.
-* The ability to modify this information if necessary. 
+* The ability to modify name/password/email if necessary. 
 
 Task Breakdown: 
 * Sign up / Sign in button in Accounts page
@@ -24,11 +25,16 @@ Acceptance Criteria:
 * I want the ability to look and filter these properties according to the attributes I select  
 
 Task Breakdown: 
-* By default, for the "buy house" and the "rent house" pages, they display all the available houses
-* There will be a filter check option at the top
+* Create the templates for each property
+* Display all the available properties
+* Find the filtered properties in the database
+* Price filtering: Slider
+* Location filtering: Checkboxes
+* Dimensions: Drop down
+* Number of beds/baths: Clicker
+* Type of property: Checkboxes
 
 --------------------------------------------------------------------------
-
 
 # Requests for visits for properties
 As a home buyer/renter, I want to be able to click on a particular building and request a visit at an available date that suits me
