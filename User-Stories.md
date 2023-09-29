@@ -1,9 +1,9 @@
 # Managing accounts
-As a buyer/renter/broker/admin, I want to setup an account so that I can include all my information so that I can be easily communicated with in order to conduct my business adequately. 
+As a buyer/renter/broker/admin, I want to setup an account so that I can include all my information and can be easily communicated with in order to conduct my business adequately. 
 
 Acceptance Criteria:
 * I want the ability to set my name so I can be identified.
-* I want the ability to choose if I am a buyer, renter, broker or system administrator.
+* I want the ability to choose if I am a buyer, renter or broker.
 * I want the ability to set a password for security.
 * I want the ability to set my email so I can be contacted.
 * The ability to modify name/password/email if necessary. 
@@ -17,7 +17,7 @@ Task Breakdown:
 * Hash password when logging in / requirements for password.
 * Look if username/password matches a user in the database.
 * Display message if username/password incorrect.
-* When creating an account, it will also create an object in the database .
+* When creating an account, it will also create an object in the database 
 
 --------------------------------------------------------------------------
 
@@ -32,10 +32,10 @@ Task Breakdown:
 * Create the little square templates for each property for the home page
 * Find the filtered properties in the database
 * Price filtering: Slider
-* Location filtering: Checkboxes
+* Location filtering: Check-boxes
 * Dimensions: Drop down
 * Number of beds/baths: Clicker
-* Type of property: Checkboxes
+* Type of property: Check-boxes
 * Display all the available properties
 * When clicking on a property, another page with more detailed information pops up such as more images, price, mortgage calculator (including a request button).
 * Create template/page for each property including images, price, mortgage calculator, visit request button.
@@ -59,12 +59,12 @@ Task Breakdown:
 --------------------------------------------------------------------------
 
 # CRUD operations on properties
-As a real estate broker, I want to be able to seamlessly list and manage properties on behalf of my clients, so that I can simplify the real-estate workflow and efficiently manage the selling process of the properties. 
+As a real estate broker, I want to be able to list and manage properties on behalf of my clients, so that I can simplify the real-estate workflow and efficiently manage the selling process of the properties. 
 
 Acceptance criteria:
 * I want to be able to create property listings and add a description with relevant details to the property. 
 * I want to be able to edit property listings so that I can update information regarding the property. 
-* After listing my properties I want to be able to view all my listings and read the descriptions. 
+* After listing my properties, I want to be able to view all my listings and read the descriptions. 
 * I want to be able to delete the property listings that are no longer available.
 
 Task Breakdown:
