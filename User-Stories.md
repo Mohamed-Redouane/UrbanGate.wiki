@@ -91,5 +91,13 @@ Acceptance Criteria:
 
 Task Breakdown:
 * Have an "edit brokers" button on account page that can manage/delete broker information 
-* Clicking "edit brokers" leads to a new page.
+* Clicking "edit brokers" leads to a new page with a listing of all brokers.
 * Create "Create broker" button. 
+* Clicking on "create broker" button will pop a new form to fill (email, name, password). 
+* Data on new broker is saved in database.
+* Create "Update broker" button. 
+* Clicking "Update broker" button will allow to change information about the broker. 
+* Create "save" button on update broker form will save new information in database.
+* Create "Cancel" button on the update broker form will erase all new information edited in the form.
+* Create "Delete broker" button.
+* Clicking on "delete broker" will erase the broker's information in the database.
