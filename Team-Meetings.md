@@ -32,3 +32,15 @@ Total time: 1h30 min
 * Continued the README file.
 
 Total time: 1h30 min
+
+# Meeting 4 (in Person) 
+> _(September 28, 2023)_ <br>
+> _All members present_
+* Demonstrated README and wiki to TA. 
+* Improved the README file. 
+* Discussed and divided the user stories into tasks and created issues for every one of them. 
+* Discussed about the design of features we want to implement.
+* Discussed about the UI.
+* Setup the environment for sprint 2 
+
+Total time: 1h15 min
