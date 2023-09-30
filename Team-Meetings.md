@@ -15,7 +15,7 @@ Total time: 45 minutes
 * Reviewed and discussed the requirements of the project
 * Decided on the name of our group
 * Familiarized with how to use GitHub Wiki
-* Decided to meet every 2 days
+* Decided to meet every 2-3 days for sprint 2 and beyond
 * Split the tasks for Sprint 1
 
 Total time: 1h30 min
