@@ -13,11 +13,9 @@ Total time: 45 minutes
 > _(September 19, 2023)_ <br>
 > _All members present_
 * Reviewed and discussed the requirements of the project
-* Decided on pair programming (2)
-* Decided to have pairs work on complete tasks, which would require knowledge of frontend and backend
 * Decided on the name of our group
 * Familiarized with how to use GitHub Wiki
-* Decided to meet weekly on Sundays
+* Decided to meet every 2 days
 * Split the tasks for Sprint 1
 
 Total time: 1h30 min
