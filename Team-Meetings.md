@@ -42,3 +42,20 @@ Total time: 1h30 min
 * Setup the environment for sprint 2 
 
 Total time: 1h15 min
+
+# Meeting 5 (Online) 
+> _(September 30, 2023)_ <br>
+> _All members present_
+* Discussed priorities and what needs to be done first
+* Assigned specific roles and discussed frontend React features  
+Total time: 25 min
+
+# Meeting 6 (Online) 
+> _(October 1, 2023)_ <br>
+> _1 member missing_
+* Looked at frontend progress 
+* Prototype of houses being displayed as cards in a page
+* Sign in/ Sign up buttons were created 
+* Discussion of backend and how to use Express library
+
+Total time: 25 min
