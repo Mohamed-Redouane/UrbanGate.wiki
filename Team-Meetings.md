@@ -48,6 +48,7 @@ Total time: 1h15 min
 > _All members present_
 * Discussed priorities and what needs to be done first
 * Assigned specific roles and discussed frontend React features  
+
 Total time: 25 min
 
 # Meeting 6 (Online) 
