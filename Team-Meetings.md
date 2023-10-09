@@ -69,7 +69,7 @@ Total time: 25 min
 
 Total time: 45 min
 
-# Meeting 7 (Online) 
+# Meeting 8 (Online) 
 > _(October 8, 2023)_ <br>
 > _All members present_
 * Showed progress with the database and explained to the team how it works.
