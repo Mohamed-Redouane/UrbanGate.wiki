@@ -53,10 +53,28 @@ Total time: 25 min
 
 # Meeting 6 (Online) 
 > _(October 1, 2023)_ <br>
-> _1 member missing_
+> _1 member missing (Matthew)_
 * Looked at frontend progress 
 * Prototype of houses being displayed as cards in a page
 * Sign in/ Sign up buttons were created 
 * Discussion of backend and how to use Express library
 
 Total time: 25 min
+
+# Meeting 7 (In-Person) 
+> _(October 5, 2023)_ <br>
+> _1 member missing (Tanzir)_
+* Reviewed Github with the TA. Comments: We should be rewriting the issues more in details, one for each task. 
+* Merged everyone's work into GitHub and validating if it worked. Came to a consensus that one should push as soon as they are done with one feature to not create too many merging conflicts.
+
+Total time: 45 min
+
+# Meeting 7 (Online) 
+> _(October 8, 2023)_ <br>
+> _All members present_
+* Showed progress with the database and explained to the team how it works.
+* Able to create an object in the database through the sign up form. Able to only sign up with the same email once, meaning there will be no creation of two objects with the same email. 
+* Next meeting will be tomorrow, where progress on the database should be made. 
+* Discussed about adding a pop-up message if the sign up email already exists. 
+
+Total time: 20 min
