@@ -78,3 +78,13 @@ Total time: 45 min
 * Discussed about adding a pop-up message if the sign up email already exists. 
 
 Total time: 20 min
+
+# Meeting 9 (Online) 
+> _(October 10, 2023)_ <br>
+> _All members present_
+* Discussed about the next steps to take:
+* Azmi and My-Linh are responsible for the mortgage calculator
+* Anthony and Matt are responsible for the creation of properties in the database through a button
+* Tanzir and Mohammed are responsible for storing userID in localstorage (sessions)
+
+Total time: 20 min
