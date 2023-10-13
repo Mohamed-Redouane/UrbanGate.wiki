@@ -109,3 +109,18 @@ Total time: 20 min
 * Mohammed is still trying to fix the request visits with the database.
 * Tanzir will work on the front-end validation.
 
+# Meeting 12 (Online)
+> _(October 12, 2023)_ <br>
+> _All members present_
+* We adjusted the dropdown filters to only one selected option possible in the home page to facilitate the filtering process. 
+* We adjusted the form in the create property to display dropdown menu options to facilitate the filtering process. 
+* Filtering from front-end and fetching the filtered properties in the database is done and works well. The only issue is with the price range filtering, since it is not the same type as the other filters. We still need to determine if we want to find a solution for slider filtering or change the price range filter into a dropdown box. 
+* Broker validation from the front-end works. The buttons create/manage on the broker's page is only available/seen if the user has logged in in a broker's account. Or else, the user sees another user interface without the buttons. 
+* More detail page is able to retrieve the property's attributes from the database through its id. Had problems with area, beds and baths, but has been resolved due to different type (string vs number). Since changes from the house.tsx files have been made, the more detail page might need to be reworked on. 
+* Request visit still needs to be worked on. Need to be able to retrieve the information from the database. 
+* One problem that has came up is the option to click both options of buyer/broker in the sign in/sign up page. 
+* Discussed about the next step to take today: 
+* Matt and Mohammed will try to fix the request visits. 
+* Antoine and Tanzir will work on the update/delete brokers. 
+* My-Linh will work on the display About us Page.
+* Azmi will work on the display of the Broker's page.
