@@ -104,8 +104,8 @@ Total time: 20 min
 * Discussed and reviewed on how the pull request from yesterday's work were made. Everyone reviewed the same branch in order to be able to merge. While merging, a few conflict arose. But by looking carefully at the files and the previous work done, the conflicts were resolved and yesterday's work were able to all merge into main. 
 * Discussed about the next step to take today: 
 * My-Linh and Anthony will work on the dropdown menu in the form of creation of property, fix the schema of the database for the options of property location, and filter the database according to the filter button choices. 
-* Matt: detail page
-* Azmi: sign in/sign up 
-* Mohammed: fix request visit
-* Tanzir: Front-end validation
+* Matt is responsible for the more detail page on each property.
+* Azmi is responsible for the position of sign in/sign up button.
+* Mohammed is still trying to fix the request visits with the database.
+* Tanzir will work on the front-end validation.
 
