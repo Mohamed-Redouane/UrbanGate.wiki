@@ -110,7 +110,7 @@ Total time: 20 min
 * Tanzir will work on the front-end validation.
 
 # Meeting 12 (Online)
-> _(October 12, 2023)_ <br>
+> _(October 13, 2023)_ <br>
 > _All members present_
 * We adjusted the dropdown filters to only one selected option possible in the home page to facilitate the filtering process. 
 * We adjusted the form in the create property to display dropdown menu options to facilitate the filtering process. 
@@ -121,6 +121,22 @@ Total time: 20 min
 * One problem that has came up is the option to click both options of buyer/broker in the sign in/sign up page. 
 * Discussed about the next step to take today: 
 * Matt and Mohammed will try to fix the request visits. 
-* Antoine and Tanzir will work on the update/delete brokers. 
+* Anthony and Tanzir will work on the update/delete brokers. 
 * My-Linh will work on the display About us Page.
 * Azmi will work on the display of the Broker's page.
+
+# Meeting 12 (Online)
+> _(October 14, 2023)_ <br>
+> _1 member missing (Mohammed)_
+* Anthony and Tanzir finished working on broker update and delete operation. CRUD operations on brokers are done and are well working. 
+* Matt worked on delete properties. Update/Edit properties still need to be done. 
+* Request visits still needs to be worked on. Mohammed has been assigned to making it work. 
+* Discussed about the next step to take for the next meeting: 
+* Include references in the code as comments.
+* Fix/work on the github issues assignments. Everyone should go through the issues and assigned to themselves if have worked on it previously. This is because we didn't know how to properly use github and assign issues to each one of us, and match pull requests according to the issues worked on. 
+* My-Linh will work on the front-end of the houses and the header. 
+* Azmi will work on the front-end of the broker's page and sign in/sign up.
+* Matt will work on the update properties. 
+* Anthony will reorganize the issues to ensure there are no duplicates.
+* Mohammed will continue to work on the request visits.
+* Tanzir will work on the displaying of the user type next to the sign in/sign up button. 
