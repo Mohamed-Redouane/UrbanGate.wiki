@@ -82,6 +82,7 @@ Total time: 20 min
 # Meeting 9 (Online) 
 > _(October 10, 2023)_ <br>
 > _All members present_
+
 Discussed about the next steps to take:
 * Azmi and My-Linh are responsible for the mortgage calculator
 * Anthony and Matt are responsible for the creation of properties in the database through a button
@@ -93,6 +94,7 @@ Total time: 20 min
 > _(October 11, 2023)_ <br>
 > _All members present_
 * Discussed and reviewed how to use github when there are pull requests. Reviewees need to be assigned before being able to merge branch. Need to close issues if a pull request complete the task described in the issue.
+
 Discussed about the next step to take: 
 * Azmi and My-Linh are responsible for the dropdown multi-select filter
 * Anthony and Tanzir are responsible for the display of house templates from the database (from create property)
@@ -102,6 +104,7 @@ Discussed about the next step to take:
 > _(October 12, 2023)_ <br>
 > _All members present_
 * Discussed and reviewed on how the pull request from yesterday's work were made. Everyone reviewed the same branch in order to be able to merge. While merging, a few conflict arose. But by looking carefully at the files and the previous work done, the conflicts were resolved and yesterday's work were able to all merge into main. 
+
 Discussed about the next step to take today: 
 * My-Linh and Anthony will work on the dropdown menu in the form of creation of property, fix the schema of the database for the options of property location, and filter the database according to the filter button choices. 
 * Matt is responsible for the more detail page on each property.
@@ -119,6 +122,7 @@ Discussed about the next step to take today:
 * More detail page is able to retrieve the property's attributes from the database through its id. Had problems with area, beds and baths, but has been resolved due to different type (string vs number). Since changes from the house.tsx files have been made, the more detail page might need to be reworked on. 
 * Request visit still needs to be worked on. Need to be able to retrieve the information from the database. 
 * One problem that has came up is the option to click both options of buyer/broker in the sign in/sign up page. 
+
 Discussed about the next step to take today: 
 * Matt and Mohammed will try to fix the request visits. 
 * Anthony and Tanzir will work on the update/delete brokers. 
