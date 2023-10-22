@@ -148,8 +148,19 @@ Discussed about the next step to take for the next meeting:
 
 # Meeting 13 (Online)
 > _(October 17, 2023)_ <br>
-
+* Request visits still has some issues. They are sent to the database, but there are some issues with the id retrieving. 
+* Anthony has been refactoring the code to make the code more readable.
+* About page and Houses/Property Detail front end has been finished. 
 
 
 # Meeting 14 (Online)
 > _(October 22, 2023)_ <br>
+* Pull requests pending have been reviewed together and merged. The frontend of the website has been mainly been finished. 
+* Request visits are still being worked on. There's still an issue with the relationship between properties/brokers id and the relationship between properties and the visit request. Mohammed will continue to debug and make it work. 
+* There's an issue with the delete properties feature. The property is not being deleted from the database for the arrays of properties owned by a broker.
+* The type of user "renter" is missing. The button morgarge calculator should not be displayed if the account is a renter user. Anthony and Tanzir are responsible to fix that. 
+* The price range filter needs to be redone. An option discussed is to do a filter dropdown with different ranges of price. My-Linh will work on that. 
+* Matt and Azmi will be planning the sprint 3 and write new user stories to work on for the oncoming sprint.
+
+ 
+
