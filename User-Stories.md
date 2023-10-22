@@ -101,3 +101,23 @@ Task Breakdown:
 * Create "Cancel" button on the update broker form will erase all new information edited in the form.
 * Create "Delete broker" button.
 * Clicking on "delete broker" will erase the broker's information in the database.
+
+--------------------------------------------------------------------------
+
+# Search for Brokers
+
+As a buyer/renter, I want to have the ability to search for brokers so that I can find and connect with the right real estate professionals to assist me in my property-related needs.
+
+Acceptance Criteria:
+* On the homepage of the real estate website, there should be an easily accessible search bar.
+* The search bar should allow me to input various search criteria, such as location, specialization (renting, buying, condos, apartments, etc...), or broker name.
+* When I perform a search, the website should display a list of brokers that match my search criteria.
+* Each broker's profile should show their name, photo, location, contact information, and a brief description of their services.
+* The search results page should have filters that allow me to refine my search, including options to sort by location, specialties, and customer ratings.
+
+Task Breakdown:
+* Implement a search bar on the homepage of the website.
+* Create a search function that can process user input and return matching broker profiles from the database.
+* Display search results with relevant broker information.
+* Build individual broker profile pages that can be accessed by clicking on a broker in the search results.
+* Implement filters and sorting options to enhance the user's search experience.
