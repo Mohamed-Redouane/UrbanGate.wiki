@@ -145,3 +145,11 @@ Discussed about the next step to take for the next meeting:
 * Anthony will reorganize the issues to ensure there are no duplicates.
 * Mohammed will continue to work on the request visits.
 * Tanzir will work on the displaying of the user type next to the sign in/sign up button. 
+
+# Meeting 13 (Online)
+> _(October 17, 2023)_ <br>
+
+
+
+# Meeting 14 (Online)
+> _(October 22, 2023)_ <br>
