@@ -121,3 +121,21 @@ Task Breakdown:
 * Display search results with relevant broker information.
 * Build individual broker profile pages that can be accessed by clicking on a broker in the search results.
 * Implement filters and sorting options to enhance the user's search experience.
+
+--------------------------------------------------------------------------
+
+# Submit an Offer to Buy a Property
+
+As a broker, I want to have the ability to send offers to buy properties so I can easily and promptly purchase properties on behalf of my clients.
+
+Acceptance Criteria:
+* When I visit the page of the property I want a button to send an offer available to me.
+* I want a notification to be sent to the seller upon me sending my offer so that they are aware of it.
+* I want to know if the seller accepts or declines my offer.
+
+Task Breakdown:
+* Create a make offer button which is only available to brokers which displays a form
+* When the button is interacted with, the broker shall be prompted to fill a form. 
+* The seller can interact with the offer to accept or decline.
+* Upon pressing accept the status of the property shall be changed to "sold".
+* Declining the offer sends a notification to alert buyer it has been declined.
