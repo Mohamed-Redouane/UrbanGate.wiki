@@ -139,3 +139,26 @@ Task Breakdown:
 * The seller can interact with the offer to accept or decline.
 * Upon pressing accept the status of the property shall be changed to "sold".
 * Declining the offer sends a notification to alert buyer it has been declined.
+
+# Offers Management (View, Accept, Reject)
+
+As a registered user (Broker or buyer/renter), I want to be able to manage offers related to properties so that I can efficiently review, accept, or reject offers that have been made on the properties.
+
+Acceptance Criteria:
+* When I log in to my user account, I should have access to a section to manage offers.
+* In the offers management section, I want to see a list of all the offers I've received on my listed properties.
+* Each offer in the list should display essential details, including the property's name or address, the offer amount, the date the offer was made, and the status of the offer.
+* I should be able to click on an offer to view more detailed information about it, such as the buyer's contact information, any attached messages, and any terms and conditions associated with the offer.
+* In the detailed view of an offer, I want the ability to accept the offer, which signifies my intention to proceed with the sale, or reject the offer if it does not meet my requirements.
+* If I choose to accept an offer, I should be prompted to confirm the acceptance.
+* If I choose to reject an offer, I should be prompted to confirm the rejection and optionally provide a reason for the rejection.
+* I should be able to easily navigate back to the list of offers from the detailed view.
+* Once I've accepted or rejected an offer, the offer's status should be updated accordingly in the list of offers.
+
+Task Breakdown:
+* Create an offers management section accessible from the user's dashboard.
+* Develop a user interface for displaying a list of offers, along with their relevant details.
+* Design a detailed view for each offer, accessible by clicking on an offer in the list.
+* Implement functionality to accept or reject offers and provide confirmation prompts.
+* Allow users to provide additional details or reasons when accepting or rejecting offers.
+* Update the status of offers in real-time based on the user's actions.
