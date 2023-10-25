@@ -8,5 +8,23 @@
 - Tanzir Hoque (40210275) : Overviewed User Stories, improved project description, assigned roles. (2 hrs)
 
 # Sprint 2
+
+<table>
+<tr> <th> Person </th><th> Worked on </th></tr>
+<tr> <th> Anthony El-Khoury (40262893)</th> 
+<td> 
+Account system: <ul> 
+<li> Creation of an account in data base</li> 
+<li> Verification of the information before creating a user </li>  
+<li> Successful sign-in sends an ID that is stored in local storage of browser </li> 
+<li> In any case, sends an alert with the appropriate message </li>   
+</ul> 
+<br>
+CRUD and filtering on properties: <ul>
+<li> Creation of a property that gets stored in database</li>
+<li> Sending back the correct response whether the creation succeeded or failed</li>
+<li> Filtering of the properties based on check-boxes </li>
+ </ul></td></tr>
+
 # Sprint 3
 # Sprint 4
