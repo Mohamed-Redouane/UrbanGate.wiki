@@ -162,5 +162,11 @@ Discussed about the next step to take for the next meeting:
 * The price range filter needs to be redone. An option discussed is to do a filter dropdown with different ranges of price. My-Linh will work on that. 
 * Matt and Azmi will be planning the sprint 3 and write new user stories to work on for the oncoming sprint.
 
- 
-
+ # Meeting 15 (Online)
+> _(October 24, 2023)_ <br>
+* Pull requests pending have been reviewed together and merged.
+* The filter price and the status price have been implemented and are working well.
+* The verification of already existing email has been implemented during sign-up/creating/editing an account.  
+* Request visits is working and can be displayed on the broker's account. However, the reschedule and cancel feature have not been implemented yet. Those features will have to be worked on during sprint 3. 
+* One problem encountered that we will try to fix during sprint 3 is when deleting a broker, the associated properties are not deleted and are still being displayed.
+* Things to do before end of sprint 2: set up Github Actoins, refactoring and add references, set up user stories/task breakdowns and issues for sprint 3.
