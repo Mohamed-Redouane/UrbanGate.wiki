@@ -8,7 +8,6 @@
 - Tanzir Hoque (40210275) : Overviewed User Stories, improved project description, assigned roles. (2 hrs)
 
 # Sprint 2
-
 <table>
 <tr> <th> Person </th><th> Worked on </th></tr>
 <tr> <th> Anthony El-Khoury (40262893)</th> 
@@ -25,6 +24,7 @@ CRUD and filtering on properties: <ul>
 <li> Sending back the correct response whether the creation succeeded or failed</li>
 <li> Filtering of the properties based on check-boxes </li>
  </ul></td></tr>
+</table>
 
 # Sprint 3
 # Sprint 4
