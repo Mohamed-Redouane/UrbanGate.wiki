@@ -106,48 +106,49 @@ Task Breakdown:
 
 # Search for Brokers
 
-As a buyer/renter, I want to have the ability to search for brokers so that I can find and connect with the right real estate professionals to assist me in my property-related needs.
+As a home-buyer/renter, I want to have the ability to search for brokers so that I can find and connect with the right real estate professionals to assist me in my property-related needs.
 
 Acceptance Criteria:
-* On the homepage of the real estate website, there should be an easily accessible search bar.
-* The search bar should allow me to input various search criteria, such as location, specialization (renting, buying, condos, apartments, etc...), or broker name.
+* On the broker page of the real estate website, there should be an easily accessible search bar and I should see all the available brokers.
+* The search bar should allow me to input the broker's name.
 * When I perform a search, the website should display a list of brokers that match my search criteria.
-* Each broker's profile should show their name, photo, location, contact information, and a brief description of their services.
+* Each broker's profile should show their name, photo, contact information, and a brief description of their services.
 * The search results page should have filters that allow me to refine my search, including options to sort by location, specialties, and customer ratings.
 
 Task Breakdown:
-* Implement a search bar on the homepage of the website.
-* Create a search function that can process user input and return matching broker profiles from the database.
-* Display search results with relevant broker information.
+* Implement a search bar on the broker of the website.
+* Make the search bar only visible to home-buyers and renters.
+* Display initially all the brokers on the page
+* Create a search function that can process user input (name of broker) and return matching broker profiles from the database.
 * Build individual broker profile pages that can be accessed by clicking on a broker in the search results.
-* Implement filters and sorting options to enhance the user's search experience.
+* Implement filtering options to enhance the user's search experience.
 
 --------------------------------------------------------------------------
 
 # Submit an Offer to Buy a Property
 
-As a broker, I want to have the ability to send offers to buy properties so I can easily and promptly purchase properties on behalf of my clients.
+As a home-buyer, I want to have the ability to send offers to the broker to buy properties so I can easily and promptly purchase properties.
 
 Acceptance Criteria:
 * When I visit the page of the property I want a button to send an offer available to me.
-* I want a notification to be sent to the seller upon me sending my offer so that they are aware of it.
-* I want to know if the seller accepts or declines my offer.
+* I want a notification to be sent to the broker upon me sending my offer so that they are aware of it.
+* I want to know if the broker accepts or declines my offer.
 
 Task Breakdown:
-* Create a make offer button which is only available to brokers which displays a form
-* When the button is interacted with, the broker shall be prompted to fill a form. 
-* The seller can interact with the offer to accept or decline.
-* Upon pressing accept the status of the property shall be changed to "sold".
-* Declining the offer sends a notification to alert buyer it has been declined.
+* Create a make offer button in the detailed houses page which is only available to home-buyers which displays a form
+* When the button is interacted with, the home-buyer shall be prompted to fill a form with a price. 
+* When the offer is sent, the right message is alerted.
+* The broker should be able to see that an offer was made to a property
+* The home-buyer should be able to see a list of all the offers they have done through a new page and the status of their offer
 
 # Offers Management (View, Accept, Reject)
 
-As a registered user (Broker or buyer/renter), I want to be able to manage offers related to properties so that I can efficiently review, accept, or reject offers that have been made on the properties.
+As a registered user (Broker or buyer), I want to be able to manage offers related to properties so that I can efficiently review, accept, or reject offers that have been made on the properties.
 
 Acceptance Criteria:
 * When I log in to my user account, I should have access to a section to manage offers.
 * In the offers management section, I want to see a list of all the offers I've received on my listed properties.
-* Each offer in the list should display essential details, including the property's name or address, the offer amount, the date the offer was made, and the status of the offer.
+* Each offer in the list should display essential details, including the property's name or address, the offer amount, the date the offer was made.
 * I should be able to click on an offer to view more detailed information about it, such as the buyer's contact information, any attached messages, and any terms and conditions associated with the offer.
 * In the detailed view of an offer, I want the ability to accept the offer, which signifies my intention to proceed with the sale, or reject the offer if it does not meet my requirements.
 * If I choose to accept an offer, I should be prompted to confirm the acceptance.
@@ -156,9 +157,11 @@ Acceptance Criteria:
 * Once I've accepted or rejected an offer, the offer's status should be updated accordingly in the list of offers.
 
 Task Breakdown:
-* Create an offers management section accessible from the user's dashboard.
-* Develop a user interface for displaying a list of offers, along with their relevant details.
+* Create an offers management page (with a respective nav-bar) accessible from the user's dashboard.
+* This new offers page will display the submitted offers for the home-buyer
+* This new offers page will display the received offers for the broker
 * Design a detailed view for each offer, accessible by clicking on an offer in the list.
 * Implement functionality to accept or reject offers and provide confirmation prompts.
-* Allow users to provide additional details or reasons when accepting or rejecting offers.
+* Allow users to provide additional details or reasons when a broker accepts or rejects offers.
 * Update the status of offers in real-time based on the user's actions.
+* Don't display the a property if an offer has been accepted 
