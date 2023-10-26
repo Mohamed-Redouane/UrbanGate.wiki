@@ -56,6 +56,29 @@ Others <ul>
 <li> Identification of user type on header </li>
 <li> Documentation on Meeting Minutes </li>
 
+
+<tr> <th> Azmi Abidi (40248132)</th> 
+<td> 
+Search for Properties: <ul> 
+<li> Implementation of filters </li>  
+<li> Implementation of the Calculator Mortgage </li> 
+<li> Logic of the Calculator Mortgage </li> 
+</ul> 
+<br>
+Request Visit Button: <ul>
+<li> Implementation of the request visit button </li>
+<li> Implementation of the choices for time as a dropdown list </li>
+<li> Implementation of a calendar for dates </li>
+<li> Frontend and design of the Request Visit Button </li>
+</ul>
+<br>
+Other <ul>
+<li> Frontend of Broker/Admin page </li>
+<li> Frontend of Accounts page </li>
+<li> Search bar for the Houses page </li>
+<li> Sign In and Log In forms </li>
+
+
 </table>
 
 # Sprint 3
