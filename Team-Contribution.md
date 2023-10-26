@@ -50,10 +50,10 @@ Managing Accounts: <ul>
 <td> 
 Search for Properties: <ul> 
 <li> Creation house template & detail house template </li> 
-<li> Creation of filter box with the filtering dropdown</li>  
+<li> Creation of filter box with the all the different filtering dropdown</li>  
 <li> Front-end of House pages & More Detail Page </li>
-<li> Filtering of properties</li> 
-<li> Implementatiion Calculator Mortgage </li> 
+<li> Implementation of filtering of properties </li> 
+<li> Implementation Calculator Mortgage </li> 
 </ul> 
 <br>
 Others <ul>
