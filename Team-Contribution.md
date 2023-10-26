@@ -17,12 +17,17 @@ Account system: <ul>
 <li> Verification of the information before creating a user </li>  
 <li> Successful sign-in sends an ID that is stored in local storage of browser </li> 
 <li> In any case, sends an alert with the appropriate message </li>   
+<li>Logic for the updating of user information </li>
 </ul> 
 <br>
 CRUD and filtering on properties: <ul>
 <li> Creation of a property that gets stored in database</li>
 <li> Sending back the correct response whether the creation succeeded or failed</li>
 <li> Filtering of the properties based on check-boxes </li>
+</ul>
+Preparation for testing: <ul>
+<li> Setup github actions </li>
+</ul>
 
 <tr> <th> Matthew Thomas Pompeo (40263242)</th> 
 <td> 
