@@ -37,8 +37,9 @@ CRUD for Properties: <ul>
 Managing Accounts: <ul>
 <li> Creation of Sign in/sign up forms </li>
 <li> Handling form submissions to make post request <li>
+</ul>
 
- </ul></td></tr>
+</td></tr>
 </table>
 
 
