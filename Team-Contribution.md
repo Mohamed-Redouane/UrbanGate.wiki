@@ -23,11 +23,7 @@ CRUD and filtering on properties: <ul>
 <li> Creation of a property that gets stored in database</li>
 <li> Sending back the correct response whether the creation succeeded or failed</li>
 <li> Filtering of the properties based on check-boxes </li>
- </ul></td></tr>
-</table>
 
-<table>
-<tr> <th> Person </th><th> Worked on </th></tr>
 <tr> <th> Matthew Thomas Pompeo (40263242)</th> 
 <td> 
 CRUD for Properties: <ul> 
@@ -35,15 +31,17 @@ CRUD for Properties: <ul>
 <li> Fetch property paramaters by Id <li>
 <li> Sending paramaters through Urls to the frontend and backend <li>
 <li> Edit Properties page to edit the property's elements and change them in the database </li> 
-<li> Delete properties page to confirm the deletion of a property and remove the property from existing listings/database </li>  
-<li> </li>   
+<li> Delete properties page to confirm the deletion of a property and remove the property from existing listings/database </li>    
 </ul> 
 <br>
 Managing Accounts: <ul>
 <li> Creation of Sign in/sign up forms </li>
 <li> Handling form submissions to make post request <li>
+
  </ul></td></tr>
 </table>
+
+
 
 
 # Sprint 3
