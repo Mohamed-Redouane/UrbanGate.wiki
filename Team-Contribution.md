@@ -45,18 +45,17 @@ Managing Accounts: <ul>
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
 <td> 
 Search for Properties: <ul> 
-<li> Creation house template </li> 
+<li> Creation house template & detail house template </li> 
 <li> Creation of filter box with the filtering dropdown</li>  
-<li> Front-end of House pages </li>
-<li> Creation detail house template </li> 
-<li> Filtering of properties to be displayed on front-end </li> 
-<li> Co-creation of Calculator Mortgage </li> 
+<li> Front-end of House pages & More Detail Page </li>
+<li> Filtering of properties</li> 
+<li> Calculator Mortgage </li> 
 </ul> 
 <br>
 Others <ul>
 <li> Frontend of About Page </li>
 <li> Identification of user type on header </li>
-
+<li> Documentation on Meeting Minutes </li>
 
 </table>
 
