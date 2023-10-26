@@ -78,6 +78,29 @@ Other <ul>
 <li> Search bar for the Houses page </li>
 <li> Sign In and Log In forms </li>
 
+<tr> <th> Tanzir Hoque (40210275)</th> 
+<td> 
+CRUD for Brokers: <ul> 
+<li> Implementation of the editing broker button </li>
+<li> Implementation of the new page corresponding to the broker to be edited, displaying data </li>
+<li> Implementation of the updating broker page, basic implementation of checking if broker already exists </li> 
+<li> Deleting the broker and removing the broker from the database </li>    
+<li> Deleting the properties associated with the broker to be deleted </li>  
+<li> Display all properties associated with the corresponding broker in Manage Properties </li>
+</ul> 
+<br>
+Managing Accounts: <ul>
+<li> Detailed implementation of User sign-in and logic to check validity </li>
+</ul>
+<br>
+User Permissions: <ul>
+<li> Display "Send Visit Request" and "Mortgage Calculator" to homebuyers & renters, and the latter to homebuyers only. </li>
+</ul>
+<br>
+Admin CRUD Operations: <ul>
+<li> Added admin role, admin CRUD operations. </li>
+</ul>
+
 
 </table>
 
