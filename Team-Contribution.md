@@ -62,7 +62,8 @@ Others <ul>
 <li> Documentation on Meeting Minutes </li>
 
 
-<tr> <th> Azmi Abidi (40248132)</th> 
+<tr> <th> Azmi Abidi 
+(40248132)</th> 
 <td> 
 Search for Properties: <ul> 
 <li> Implementation of filters </li>  
