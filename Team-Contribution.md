@@ -11,7 +11,6 @@
 <table>
 <tr> <th> Person </th><th> Worked on </th></tr>
 <tr> <th> Anthony El-Khoury (40262893)</th> 
-<tr> <th> Mohamed Nemroud (40153847)</th> 
 <td> 
 Account system: <ul> 
 <li> Creation of an account in data base</li> 
