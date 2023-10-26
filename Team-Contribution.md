@@ -53,7 +53,7 @@ Search for Properties: <ul>
 <li> Creation of filter box with the filtering dropdown</li>  
 <li> Front-end of House pages & More Detail Page </li>
 <li> Filtering of properties</li> 
-<li> Calculator Mortgage </li> 
+<li> Implementatiion Calculator Mortgage </li> 
 </ul> 
 <br>
 Others <ul>
