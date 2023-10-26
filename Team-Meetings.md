@@ -173,3 +173,14 @@ Discussed about the next step to take for the next meeting:
 * Request visits is working and can be displayed on the broker's account. However, the reschedule and cancel feature have not been implemented yet. Those features will have to be worked on during sprint 3. 
 * One problem encountered that we will try to fix during sprint 3 is when deleting a broker, the associated properties are not deleted and are still being displayed.
 * Things to do before end of sprint 2: set up Github Actoins, refactoring and add references, set up user stories/task breakdowns and issues for sprint 3.
+
+ # Meeting 16 (Online)
+> _(October 26, 2023)_ <br>
+> _All members present_
+* Pull requests pending have been reviewed together and merged.
+* Delete broker's properties in database when the broker has been deleted
+* Front-end of request visits has been finished.
+* Anthony worked on the user stories and task breakdown for sprint 3.
+* Went over sprint 2 requirements and completed what was missing (team contribution, form evaluation to complete, user stories & task breakdown review, issues for the user stories/task breakdown has been created). 
+* Last overview/testing of the implementation of the features for sprint 2 to see if there were any errors.
+
