@@ -195,7 +195,7 @@ Total time: 30 min
 * Front-end of request visits has been finished.
 * Anthony worked on the user stories and task breakdown for sprint 3.
 * Went over sprint 2 requirements and completed what was missing (team contribution, form evaluation to complete, user stories & task breakdown review, issues for the user stories/task breakdown has been created). 
-* Last overview/testing of the implementation of the features for sprint 2 to see if there were any errors.
+* Last overview/testing of the implementation of the features for sprint 2 to see if there were any errors and writing acceptance test.
 
-Total time: 
+Total time: 2 hours
 
