@@ -27,7 +27,7 @@ CRUD and filtering on properties: <ul>
 <tr> <th> Matthew Thomas Pompeo (40263242)</th> 
 <td> 
 CRUD for Properties: <ul> 
-<li> Implementation of property detail page to display the elements of a chosen property from the houses page</li>
+<li> Implementation of property detail page to display the elements of a chosen property from the houses page </li>
 <li> Fetch property paramaters by Id <li>
 <li> Sending paramaters through Urls to the frontend and backend <li>
 <li> Edit Properties page to edit the property's elements and change them in the database </li> 
@@ -39,7 +39,6 @@ Managing Accounts: <ul>
 <li> Handling form submissions to make post request <li>
 </ul>
 
-</td></tr>
 
 
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
