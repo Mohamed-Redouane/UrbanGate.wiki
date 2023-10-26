@@ -100,7 +100,21 @@ User Permissions: <ul>
 Admin CRUD Operations: <ul>
 <li> Added admin role, admin CRUD operations. </li>
 </ul>
-
+<tr> <th> Mohamed Nemroud (40153847)</th> 
+<td> 
+Server and Database Setup: <ul> 
+<li> Created the Database. </li> 
+<li> Create the Server.</li>  
+<li> Successfully established the Connection between the Database and the Server. </li>
+<li> Designed and Implemented the Database Schema.</li> 
+</ul> 
+<br>
+Request Visit Feature Implementation <ul>
+<li> Designed the Request Visits feature, allowing users to request property visits. </li>
+<li> Developed the functionality to create a visit request and store it in the database. </li>
+<li>Implemented a mechanism to provide the user with a clear and accurate response, indicating the status of their visit request (whether it was sent or not).</li>
+<li>Created a method to efficiently retrieve visit requests from the database.</li>
+<li>Displayed the retrieved visit requests on the broker page for convenient access and management.</li>
 
 </table>
 
