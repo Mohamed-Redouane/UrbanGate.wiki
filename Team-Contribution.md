@@ -28,8 +28,8 @@ CRUD and filtering on properties: <ul>
 <td> 
 CRUD for Properties: <ul> 
 <li> Implementation of property detail page to display the elements of a chosen property from the houses page </li>
-<li> Fetch property paramaters by Id </li>
-<li> Sending paramaters through Urls to the frontend and backend </li>
+<li> Fetch property parameters by Id </li>
+<li> Sending parameters through Urls to the frontend and backend </li>
 <li> Edit Properties page to edit the property's elements and change them in the database </li> 
 <li> Delete properties page to confirm the deletion of a property and remove the property from existing listings/database </li>    
 </ul> 
