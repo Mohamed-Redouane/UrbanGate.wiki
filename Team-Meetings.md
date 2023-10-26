@@ -100,6 +100,8 @@ Discussed about the next step to take:
 * Anthony and Tanzir are responsible for the display of house templates from the database (from create property)
 * Matt and Mohammed are responsible for visit requests. 
 
+Total time: 30 min
+
 # Meeting 11 (Online)
 > _(October 12, 2023)_ <br>
 > _All members present_
@@ -111,6 +113,8 @@ Discussed about the next step to take today:
 * Azmi is responsible for the position of sign in/sign up button.
 * Mohammed is still trying to fix the request visits with the database.
 * Tanzir will work on the front-end validation.
+
+Total time: 45 min
 
 # Meeting 12 (Online)
 > _(October 13, 2023)_ <br>
@@ -129,6 +133,8 @@ Discussed about the next step to take today:
 * My-Linh will work on the display About us Page.
 * Azmi will work on the display of the Broker's page.
 
+Total time: 1 hour
+
 # Meeting 12 (Online)
 > _(October 14, 2023)_ <br>
 > _1 member missing (Mohammed)_
@@ -146,6 +152,8 @@ Discussed about the next step to take for the next meeting:
 * Mohammed will continue to work on the request visits.
 * Tanzir will work on the displaying of the user type next to the sign in/sign up button. 
 
+Total time: 45 min
+
 # Meeting 13 (Online)
 > _(October 17, 2023)_ <br>
 > _All members present_
@@ -153,6 +161,7 @@ Discussed about the next step to take for the next meeting:
 * Anthony has been refactoring the code to make the code more readable.
 * About page and Houses/Property Detail front end has been finished. 
 
+Total time: 15 min
 
 # Meeting 14 (Online)
 > _(October 22, 2023)_ <br>
@@ -164,6 +173,8 @@ Discussed about the next step to take for the next meeting:
 * The price range filter needs to be redone. An option discussed is to do a filter dropdown with different ranges of price. My-Linh will work on that. 
 * Matt and Azmi will be planning the sprint 3 and write new user stories to work on for the oncoming sprint.
 
+Total time: 30 min
+
  # Meeting 15 (Online)
 > _(October 24, 2023)_ <br>
 > _All members present_
@@ -174,6 +185,8 @@ Discussed about the next step to take for the next meeting:
 * One problem encountered that we will try to fix during sprint 3 is when deleting a broker, the associated properties are not deleted and are still being displayed.
 * Things to do before end of sprint 2: set up Github Actoins, refactoring and add references, set up user stories/task breakdowns and issues for sprint 3.
 
+Total time: 30 min
+
  # Meeting 16 (Online)
 > _(October 26, 2023)_ <br>
 > _All members present_
@@ -183,4 +196,6 @@ Discussed about the next step to take for the next meeting:
 * Anthony worked on the user stories and task breakdown for sprint 3.
 * Went over sprint 2 requirements and completed what was missing (team contribution, form evaluation to complete, user stories & task breakdown review, issues for the user stories/task breakdown has been created). 
 * Last overview/testing of the implementation of the features for sprint 2 to see if there were any errors.
+
+Total time: 
 
