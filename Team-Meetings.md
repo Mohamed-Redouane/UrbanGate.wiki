@@ -197,5 +197,18 @@ Total time: 30 min
 * Went over sprint 2 requirements and completed what was missing (team contribution, form evaluation to complete, user stories & task breakdown review, issues for the user stories/task breakdown has been created). 
 * Last overview/testing of the implementation of the features for sprint 2 to see if there were any errors and writing acceptance test.
 
-Total time: 2 hours
+# Meeting 17 (In-Person)
+> _(October 26, 2023)_ <br>
+> _All members present_
+* We have met with the TA and presented our work. Everything looks good but a few features are still missing. As we mentioned in a previous meeting, the reschedule/cancel visit request will be implemented in Sprint 3. Moreover, one feature we did not think about doing is to delete the visit request associated to a broker once the broker is deleted. We have implemented this for associated properties but not associated visit request. This will also be done for Sprint 3. 
 
+Total time: 45 min
+
+ # Meeting 18 (Online)
+> _(October 28, 2023)_ <br>
+* Recapitulation of what is left to do for sprint 2: Refactoring/References and Sprint Planning for Sprint 3. 
+* For Sprint 3, Mohammed and Matt will mainly focus on the submission of offers since it is similar to the visit requests feature. This feature needs to be implemented before doing the Offer Management.
+* For Sprint 3, Anthony and Tanzir will mainly focus on the Search for Brokers features.
+* For Sprint 3, My-Linh and Azmi will mainly focus on the Frontend of each user story.
+
+Total time: 30 min
