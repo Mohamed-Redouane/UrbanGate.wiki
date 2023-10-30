@@ -74,11 +74,11 @@
 
 
 <tr><td rowspan="6">Search for brokers</td><td>Have a search bar available to homebuyers/renters on the Broker Page.</td><td>2</td><td>high</td><td>medium</td><td>Tanzir</td></tr>
-<tr><td>Make the search bar available only to homebuyers/renters</td><td>4</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
+<tr><td>Make the search bar available only to homebuyers/renters</td><td>4</td><td>medium</td><td>medium</td><td>Mohamed</td></tr>
 <tr><td>Display all brokers if nothing is searched.</td><td>2</td><td>medium</td><td>low</td><td>Tanzir</td></tr>
 <tr><td>Search and return brokers that match the search query.</td><td>3</td><td>high</td><td>medium</td><td>Tanzir</td></tr>
 <tr><td>Every broker has a details page.</td><td>4</td><td>high</td><td>high</td><td>Tanzir</td></tr>
-<tr><td>Filter by button.</td><td>2</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
+<tr><td>Filter by button.</td><td>2</td><td>medium</td><td>medium</td><td>Mohamed</td></tr>
 
 
 <tr><td rowspan="2">Request Visits</td><td>Have the option to reschedule Visits</td><td>2</td><td>high</td><td>medium</td><td>My-Linh</td></tr>
