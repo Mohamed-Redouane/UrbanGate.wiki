@@ -57,44 +57,32 @@
 <th> Responsable </th>
 </tr>
 
-<tr><td rowspan="9">Offers Management </td><td>Create offers management page</td><td>2 </td><td>high</td><td>low</td><td>Matthew</td></tr>
+<tr><td rowspan="8">Offers Management </td><td>Create offers management page</td><td>2 </td><td>high</td><td>low</td><td>Anthony</td></tr>
 <tr><td>Display offers page to buyer/renter</td><td>2 </td><td>high</td><td>low</td><td>Matthew</td></tr>
 <tr><td>Display offers page to broker</td><td>2 </td><td>high</td><td>low</td><td>Matthew</td></tr>
 <tr><td>Details page for each offer</td><td>2 </td><td>high</td><td>low</td><td>Matthew</td></tr>
 <tr><td>Accept/Reject Offer & Confirmation Prompt</td><td>2 </td><td>high</td><td>low</td><td>Matthew</td></tr>
-<tr><td>Detailed explanation of offers acceptance/rejection</td><td>3 </td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
+<tr><td>Detailed explanation of offers acceptance/rejection</td><td>3 </td><td>medium</td><td>medium</td><td>Anthony</td></tr>
 <tr><td>Update status of offers</td><td>6 </td><td>high</td><td>medium </td><td>Tanzir</td></tr>
 <tr><td>Do not display "Send Offer" if property is purchased</td><td>3 </td><td>high</td><td>medium</td><td>Tanzir</td></tr>
 
-<tr><td rowspan="9">Offers to buy property</td><td>Create the little square templates for each property for the home page </td><td>4</td><td>high</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Find the filtered properties in the database </td><td>6</td><td>high</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Price filtering: Slider </td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Location filtering: Check-boxes</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Dimensions: Drop down</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Number of beds/baths: Clicker</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Type of property: Check-boxes</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Display all the available properties</td><td>6</td><td>high</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>When clicking on a property, another page with more detailed information pops up such as more images, price, mortgage calculator (including a request button).</td><td>6</td><td>high</td><td>low</td><td>Anthony</td></tr>
-
-
-<tr><td rowspan="5">Search for brokers</td><td>On each property page, create a request visit button.</td><td>2</td><td>medium</td><td>low</td><td>Azmi</td></tr>
-<tr><td>When the button is clicked, a calendar system appears and user should be able to click on a date and submit.</td><td>6</td><td>medium</td><td>medium</td><td>Azmi</td></tr>
-<tr><td>Date is saved in the database.</td><td>4</td><td>high</td><td>high</td><td>Azmi</td></tr>
-<tr><td>Request sent to broker.</td><td>4</td><td>medium</td><td>high</td><td>Azmi</td></tr>
-<tr><td>Display visit request on the broker's page.</td><td>6</td><td>medium</td><td>low</td><td>Azmi</td></tr>
+<tr><td rowspan="4">Offer submission</td><td>On each property page, create a make an offer button for homebuyers/renters.</td><td>2</td><td>medium</td><td>low</td><td>Azmi</td></tr>
+<tr><td>When the "send offer" is successfully sent, the correct message should display.</td><td>6</td><td>medium</td><td>medium</td><td>Anthony</td></tr>
+<tr><td>Send a message/notification to broker that an offer was made.</td><td>4</td><td>high</td><td>high</td><td>Azmi</td></tr>
+<tr><td>Display list of offers sent by homebuyers/renters on the broker page</td><td>4</td><td>medium</td><td>high</td><td>Azmi</td></tr>
 
 
 
-<tr><td rowspan="11">Request Visits</td><td>Have an "edit brokers" button on account page that can manage/delete broker information</td><td>2</td><td>high</td><td>medium</td><td>Tanzir</td></tr>
-<tr><td>Clicking "edit brokers" leads to a new page with a listing of all brokers.</td><td>4</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
-<tr><td>Create "Create broker" button.</td><td>2</td><td>medium</td><td>low</td><td>Tanzir</td></tr>
-<tr><td>Clicking on "create broker" button will pop a new form to fill (email, name, password).</td><td>3</td><td>high</td><td>medium</td><td>Tanzir</td></tr>
-<tr><td>Data on new broker is saved in database.</td><td>4</td><td>high</td><td>high</td><td>Tanzir</td></tr>
-<tr><td>Create "Update broker" button.</td><td>2</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
-<tr><td>Clicking "Update broker" button will allow to change information about the broker.</td><td>5</td><td>high</td><td>high</td><td>Tanzir</td></tr>
-<tr><td>Create "save" button on update broker form will save new information in database.</td><td>5</td><td>high</td><td>high</td><td>Tanzir</td></tr>
-<tr><td>Create "Cancel" button on the update broker form will erase all new information edited in the form.</td><td>5</td><td>medium</td><td>high</td><td>Anthony</td></tr>
-<tr><td>Create "Delete broker" button.</td><td>2</td><td>medium</td><td>high</td><td>Anthony</td></tr>
-<tr><td>Clicking on "delete broker" will erase the broker's information in the database.</td><td>6</td><td>high</td><td>high</td><td>Anthony</td></tr>
+<tr><td rowspan="6">Search for brokers</td><td>Have a search bar available to homebuyers/renters on the Broker Page.</td><td>2</td><td>high</td><td>medium</td><td>Tanzir</td></tr>
+<tr><td>Make the search bar available only to homebuyers/renters</td><td>4</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
+<tr><td>Display all brokers if nothing is searched.</td><td>2</td><td>medium</td><td>low</td><td>Tanzir</td></tr>
+<tr><td>Search and return brokers that match the search query.</td><td>3</td><td>high</td><td>medium</td><td>Tanzir</td></tr>
+<tr><td>Every broker has a details page.</td><td>4</td><td>high</td><td>high</td><td>Tanzir</td></tr>
+<tr><td>Filter by button.</td><td>2</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
+
+
+<tr><td rowspan="2">Request Visits</td><td>Have the option to reschedule Visits</td><td>2</td><td>high</td><td>medium</td><td>My-Linh</td></tr>
+<tr><td>Have the option to cancel visits.</td><td>4</td><td>medium</td><td>medium</td><td>My-Linh</td></tr>
+
 
 </table>
