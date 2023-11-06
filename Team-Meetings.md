@@ -206,9 +206,25 @@ Total time: 45 min
 
  # Meeting 18 (Online)
 > _(October 28, 2023)_ <br>
+> _All members present_
 * Recapitulation of what is left to do for sprint 2: Refactoring/References and Sprint Planning for Sprint 3. 
 * For Sprint 3, Mohammed and Matt will mainly focus on the submission of offers since it is similar to the visit requests feature. This feature needs to be implemented before doing the Offer Management.
 * For Sprint 3, Anthony and Tanzir will mainly focus on the Search for Brokers features.
 * For Sprint 3, My-Linh and Azmi will mainly focus on the Frontend of each user story.
 
 Total time: 30 min
+
+ # Meeting 19 (In-Person)
+> _(November 2nd, 2023)_ <br>
+> _All members present_
+* This meeting was a short one with the TA. We showed our progress to the TA. We have incorporated the feature of Submitting an offer. The offer is successfully sent to the database & is also successfully fetched to be displayed in the Frontend. The frontend of this feature is still need to be worked on.
+* Moreover, we clarified on the "Offer Management" user story if it needed to be implemented for Sprint 3 since it was not explicitly said in the instructions of Sprint 3. We have concluded that this feature will be implemented since it should be the same with the visit requests.
+
+ # Meeting 20 (Online)
+> _(November 5th, 2023)_ <br>
+> _All members present_
+* All pull requests have been reviewed together and merged. After merging, we realized that some features did not appear (Submit Offer button). After looking through the reviewed files, we found out that a branch was forgotten to be pushed. 
+* Frontend of the accounts page has been updated on. 
+* Search for brokers feature has also been implemented. The search broker feature has the option to be filtered by entering a broker's name (clear or enter) or by displaying all the broker's name alphabetically. 
+* Submit Offer feature works. However, the offers made to the properties are not displayed on the broker's page not the homebuyer/renter page. 
+* For the next meeting, Anthony & Matt will work on the testing; Mohammed finish the visit request management/offer management(accept/request); My-Linh & Azmi will work on the front end (brokers/fix header/offers/visit request but the last two can only be implemented once the management feature is done). 
