@@ -165,3 +165,17 @@ Task Breakdown:
 * Allow users to provide additional details or reasons when a broker accepts or rejects offers.
 * Update the status of offers in real-time based on the user's actions.
 * Don't display the a property if an offer has been accepted 
+
+# Mortgage Calculator 
+As a home-buyer, I want to have access to a mortgage calculator to determine my monthly mortgage payment according to the price, the interest rate and the term of the payment.
+
+Acceptance Criteria:
+* When I am a homebuyer, the mortgage calculator button should appear on the detail house page.
+* When I am any other user other than the homebuyer, the mortgage calculator button should appear on the detail house page.
+* When I click on the Open Calculator button, a form should pop up with inputs to fill in (mortgage payment, interest rate, term).
+* When I click on the calculate button, a message with the correct monthly payment should be displayed. 
+
+Task Breakdown:
+* Create a form with mortgage payment, interest rate & term to fill in. 
+* Create the logic behind the calculations to get the monthly payment.
+* Display a message with the monthly payment.
