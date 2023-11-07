@@ -171,7 +171,7 @@ As a home-buyer, I want to have access to a mortgage calculator to determine my 
 
 Acceptance Criteria:
 * When I am a homebuyer, the mortgage calculator button should appear on the detail house page.
-* When I am any other user other than the homebuyer, the mortgage calculator button should appear on the detail house page.
+* When I am any other user other than the homebuyer, the mortgage calculator button should not appear on the detail house page.
 * When I click on the Open Calculator button, a form should pop up with inputs to fill in (mortgage payment, interest rate, term).
 * When I click on the calculate button, a message with the correct monthly payment should be displayed. 
 
