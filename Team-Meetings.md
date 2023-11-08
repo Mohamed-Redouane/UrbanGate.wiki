@@ -227,4 +227,14 @@ Total time: 30 min
 * Frontend of the accounts page has been updated on. 
 * Search for brokers feature has also been implemented. The search broker feature has the option to be filtered by entering a broker's name (clear or enter) or by displaying all the broker's name alphabetically. 
 * Submit Offer feature works. However, the offers made to the properties are not displayed on the broker's page not the homebuyer/renter page. 
-* For the next meeting, Anthony & Matt will work on the testing; Mohammed finish the visit request management/offer management(accept/request); My-Linh & Azmi will work on the front end (brokers/fix header/offers/visit request but the last two can only be implemented once the management feature is done). 
+* For the next meeting, Anthony & Matt will work on the testing; Mohammed finish the visit request management/offer management(accept/request); My-Linh & * Azmi will work on the front end (brokers/fix header/offers/visit request but the last two can only be implemented once the management feature is done). 
+
+
+ # Meeting 20 (Online)
+> _(November 7th, 2023)_ <br>
+> _All members present_
+* Password hashing has been implemented. 
+* Fixes on the front end has been done. The modals has been improved: the visit request modal remains open after selecting a date. 
+* The feature of accepting and rejecting the visit requests has been implemented. The front end still needs to be worked on. The visit requests are displayed only on the brokers profile and only them have access to accept/reject. If the request is accepted once, and the broker continues to click on accept, it displays a message that it cannot be accepted more than once. If the request is rejected once, and the broker continues to click on reject, it displays a message that it cannot be rejected more than once. If the request is accepted, the broker can still decide to reject after accepting. The status of the visit request is displayed on the visit request template. 
+* The feature of accepting and rejecting the offers has been implemented. The front end still needs to be worked on. The feature of accepting/rejecting offers works the same as the visit requests. 
+* For next meeting with the TA, Anthony will try to implement the testing and My-Linh will do the planning for Sprint 4.
