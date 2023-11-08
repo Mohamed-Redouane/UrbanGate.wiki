@@ -125,4 +125,35 @@ Request Visit Feature Implementation <ul>
 </table>
 
 # Sprint 3
+<table>
+<tr> <th> Person </th><th> Worked on </th></tr>
+<tr> <th> Anthony El-Khoury (40262893)</th> 
+<td> 
+
+<tr> <th> Matthew Thomas Pompeo (40263242)</th> 
+<td> 
+
+<br>
+Managing Accounts: <ul>
+
+</ul>
+
+
+
+<tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
+<td> 
+Search for Properties: <ul> 
+<li> Creation house template & detail house template </li> 
+<li> Creation of filter box with the all the different filtering dropdown</li>  
+<li> Front-end of House pages & More Detail Page </li>
+<li> Implementation of filtering of properties </li> 
+<li> Implementation Calculator Mortgage </li> 
+</ul> 
+<br>
+Others <ul>
+<li> Frontend of About Page </li>
+<li> Identification of user type on header </li>
+<li> Documentation on Meeting Minutes </li>
+
+</table>
 # Sprint 4
