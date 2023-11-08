@@ -139,6 +139,7 @@ Request Visit Feature Implementation <ul>
 <li> Meeting Minutes </li>
 <li> Sprint Planning 4 </li>
 <li> User Stories </li>
+<li> Create offer page message for guest users. </li>
 </ul> 
 
 
