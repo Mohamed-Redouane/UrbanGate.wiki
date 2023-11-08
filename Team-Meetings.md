@@ -230,7 +230,7 @@ Total time: 30 min
 * For the next meeting, Anthony & Matt will work on the testing; Mohammed finish the visit request management/offer management(accept/request); My-Linh & * Azmi will work on the front end (brokers/fix header/offers/visit request but the last two can only be implemented once the management feature is done). 
 
 
- # Meeting 20 (Online)
+ # Meeting 21 (Online)
 > _(November 7th, 2023)_ <br>
 > _All members present_
 * Password hashing has been implemented. 
