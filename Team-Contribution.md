@@ -136,5 +136,14 @@ Request Visit Feature Implementation <ul>
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
 <td> 
 
+<tr> <th> Azmi Abidi (40248132) (40229505)</th> 
+<td> 
+
+<tr> <th> Tanzir Hoque (40210275)</th> 
+<td> 
+
+<tr> <th> Mohamed Nemroud (40229505)</th> 
+<td> 
+
 </table>
 # Sprint 4
