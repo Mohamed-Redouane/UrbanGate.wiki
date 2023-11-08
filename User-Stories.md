@@ -179,3 +179,21 @@ Task Breakdown:
 * Create a form with mortgage payment, interest rate & term to fill in. 
 * Create the logic behind the calculations to get the monthly payment.
 * Display a message with the monthly payment.
+
+# Visit Request and Offers Display
+As a buyer/renter, I want to be able to see a list of my visit requests and offers made so that I can efficiently review them and know if they are pending, accepted, or rejected. 
+
+Acceptance Criteria:
+* When I am a buyer/renter, a list of my visit requests and offers made should be displayed.
+* In each visit request and offer made, the status of the request and offer should be displayed (pending, accepted, rejected).
+* If a broker did not accept not reject an offer/visit request, the status should be pending. 
+* If a broker updates the status of an offer/visit request, the status should also be updated in the buyer/renter profile. 
+* When I am a guest user, a message should be displayed to prompt the user to log in in order to display any visit requests or offers made. 
+
+Task Breakdown: 
+* Create a page for guest user to prompt them into logging in to look at their offers/visit requests made (if any).
+* Display a message if there are no offers/visit requests made by the buyer/renter.
+* Create a template of offer to be displayed for the buyer/renter.
+* Display all the offers made by the buyer/renter. 
+* Create a template of visit request to be displayed for the buyer/renter.
+* Display all the visit requests made by the buyer/renter.
