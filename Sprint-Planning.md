@@ -99,7 +99,18 @@
 <th> Responsable </th>
 </tr>
 
-<tr><td rowspan="3">Mortgage Calculator</td></tr>
+<tr><td rowspan="3">Mortgage Calculator</td>
 <td>Create a form with mortgage payment, interest rate & term to fill in.</td><td>2</td><td>high</td><td>medium</td><td>My-Linh</td>
 <tr><td>Create the logic behind the calculations to get the monthly payment.</td><td>4</td><td>medium</td><td>high</td><td>My-Linh</td></tr>
 <tr><td>Display a message with the monthly payment once button calculate is clicked</td><td>2</td><td>medium</td><td>medium</td><td>My-Linh</td></tr>
+</tr>
+
+
+<tr><td rowspan="6">Visit Request and Offers Display</td>
+<td>Create a page for guest user to prompt them into logging in to look at their offers/visit requests made (if any).</td><td>2</td><td>high</td><td>medium</td><td>My-Linh</td>
+<tr><td>Display a message if there are no offers/visit requests made by the buyer/renter.</td><td>4</td><td>medium</td><td>high</td><td>My-Linh</td></tr>
+<tr><td>Create a template of offer to be displayed for the buyer/renter.</td><td>2</td><td>medium</td><td>medium</td><td>My-Linh</td></tr>
+<tr><td>Display all the offers made by the buyer/renter.</td><td>2</td><td>medium</td><td>medium</td><td>My-Linh</td></tr>
+<tr><td>Create a template of visit request to be displayed for the buyer/renter.</td><td>2</td><td>medium</td><td>medium</td><td>My-Linh</td></tr>
+<tr><td>Display all the visit requests made by the buyer/renter.</td><td>2</td><td>medium</td><td>medium</td><td>My-Linh</td></tr>
+</tr>
