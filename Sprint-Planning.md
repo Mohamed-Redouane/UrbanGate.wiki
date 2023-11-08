@@ -115,5 +115,5 @@
 </tr>
 
 <tr><td rowspan="1">Visit Request Management</td>
-<td>Create template for each visit request for Broker </td><td>2</td><td>medium</td><td>medium</td><td>Azmi</td>
+<td>Create template for each visit request for Broker page</td><td>2</td><td>medium</td><td>medium</td><td>Azmi</td>
 </tr>
