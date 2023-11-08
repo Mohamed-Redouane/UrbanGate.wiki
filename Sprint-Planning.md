@@ -99,7 +99,7 @@
 <th> Responsable </th>
 </tr>
 
-<tr><td rowspan="2">Mortgage Calculator</td>
+<tr><td rowspan="3">Mortgage Calculator</td>
 <td>Create a form with mortgage payment, interest rate & term to fill in.</td><td>2</td><td>high</td><td>medium</td><td>My-Linh</td>
 <tr><td>Create the logic behind the calculations to get the monthly payment.</td><td>4</td><td>medium</td><td>high</td><td>My-Linh</td></tr>
 <tr><td>Display a message with the monthly payment once button calculate is clicked</td><td>4</td><td>medium</td><td>medium</td><td>My-Linh</td></tr></tr>
