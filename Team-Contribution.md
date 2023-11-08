@@ -134,9 +134,11 @@ Request Visit Feature Implementation <ul>
 <td> 
 
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
+<ul>
 <li> Meeting Minutes </li>
 <li> User Stories </li>
 <li> Sprint Planning 4 </li>
+</ul>
 <td> 
 
 
