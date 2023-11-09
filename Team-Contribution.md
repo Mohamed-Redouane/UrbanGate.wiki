@@ -143,7 +143,13 @@ Request Visit Feature Implementation <ul>
 
 
 <tr> <th> Azmi Abidi (40248132) (40229505)</th> 
-<td> 
+<td>
+<ul> 
+<li> Request visit and make offer (Frontend) </li>
+<li> Acceptance Test </li>
+<li> User Stories </li>
+<li> Create a Property page and Accounts page </li>
+</ul> 
 
 <tr> <th> Tanzir Hoque (40210275)</th> 
 <td> 
