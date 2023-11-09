@@ -153,6 +153,13 @@ Request Visit Feature Implementation <ul>
 
 <tr> <th> Tanzir Hoque (40210275)</th> 
 <td> 
+Search for Brokers: <ul> 
+<li> Implementation of the ability to search for broker if homebuyer/renter </li>
+<li> Implementation of the search bar, button, and clear </li>
+<li> Implementation of the database lookup for all brokers matching search query </li> 
+<li> Display all brokers that math with the search query </li>    
+</ul> 
+
 
 <tr> <th> Mohamed Nemroud (40153847)</th> 
 <td> 
