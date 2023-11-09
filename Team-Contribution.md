@@ -127,13 +127,15 @@ Request Visit Feature Implementation <ul>
 # Sprint 3
 <table>
 <tr> <th> Person </th><th> Worked on </th></tr>
+
 <tr> <th> Anthony El-Khoury (40262893)</th> 
-<li> Helped Tanzir with the search brokers feature </li>
+<td>
+<ul> 
+<li> The search brokers feature (helped Tanzir) </li>
 <li> Implemented the sorting of brokers by name (frontend) </li>
 <li> Implemented the offers page for homebuyers: offers sent by the homebuyer can now be viewed by themselves (backend + frontend) </li>
 <li> Adjusted the CSS to update and enhance visuals *</li>
-
-<td> 
+</ul>  
 
 <tr> <th> Matthew Thomas Pompeo (40263242) </th> 
 <td>
