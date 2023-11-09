@@ -148,9 +148,25 @@ Request Visit Feature Implementation <ul>
 <tr> <th> Tanzir Hoque (40210275)</th> 
 <td> 
 
-<tr> <th> Mohamed Nemroud (40229505)</th> 
+<tr> <th> Mohamed Nemroud (40153847)</th> 
 <td> 
+Managing Accounts: <ul> 
+<li> Implemented password hashing during user creation to enhance security. </li> 
+<li> Developed password validation by comparing the entered password with the hashed version.</li>  
 
+</ul> 
+<br>
+Request Visits: <ul>
+<li> Enabled the broker acceptance or rejection of visit requests from homebuyers/renters, with corresponding updates to the request status and storing the corresponding date in the database.</li>
+<li> Implemented informative messages for users, indicating if the visit request has already been accepted or rejected. </li>
+</ul>
+<br>
+
+Submit an Offer to Buy a Property: <ul>
+<li> Created the "send offers" model in the database for organized offer management.</li>
+<li> Enabled brokers to view a list of offers. </li>
+<li> Implemented functionality to accept or reject offers submitted by homebuyers/renters, updating the request status accordingly. </li>
+<li> Provided clear and informative messages for users in case the offer is already accepted or rejected. </li>
 </table>
 
 
