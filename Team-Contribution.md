@@ -142,7 +142,7 @@ Request Visit Feature Implementation <ul>
 </ul> 
 
 
-<tr> <th> Azmi Abidi (40248132) (40229505)</th> 
+<tr> <th> Azmi Abidi (40248132) </th> 
 <td>
 <ul> 
 <li> Request visit and make offer (Frontend) </li>
