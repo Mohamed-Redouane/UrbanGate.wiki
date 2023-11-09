@@ -134,8 +134,10 @@ Request Visit Feature Implementation <ul>
 <li> The search brokers feature (helped Tanzir) </li>
 <li> Implemented the sorting of brokers by name (frontend) </li>
 <li> Implemented the offers page for homebuyers: offers sent by the homebuyer can now be viewed by themselves (backend + frontend) </li>
-<li> Adjusted the CSS to update and enhance visuals *</li>
-</ul>  
+<li> Adjusted the CSS to update and enhance visuals</li>
+</ul>
+</td> 
+</tr>
 
 <tr> <th> Matthew Thomas Pompeo (40263242) </th> 
 <td>
