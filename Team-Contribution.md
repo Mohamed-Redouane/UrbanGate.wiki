@@ -180,6 +180,15 @@ Submit an Offer to Buy a Property: <ul>
 <li> Enabled brokers to view a list of offers. </li>
 <li> Implemented functionality to accept or reject offers submitted by homebuyers/renters, updating the request status accordingly. </li>
 <li> Provided clear and informative messages for users in case the offer is already accepted or rejected. </li>
+
+<tr> <th> Matthew Thomas Pompeo (40263242) </th> 
+<td>
+<ul> 
+<li> Make an offer button to open a form (frontend) </li>
+<li> Alert on submit of form (frontend) </li>
+<li> Adding the offer to the database via endpoint (backend) </li>
+</ul> 
+
 </table>
 
 
