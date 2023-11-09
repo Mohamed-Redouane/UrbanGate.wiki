@@ -130,8 +130,14 @@ Request Visit Feature Implementation <ul>
 <tr> <th> Anthony El-Khoury (40262893)</th> 
 <td> 
 
-<tr> <th> Matthew Thomas Pompeo (40263242)</th> 
-<td> 
+<tr> <th> Matthew Thomas Pompeo (40263242) </th> 
+<td>
+<ul> 
+<li> Created an offer button on the more property detail page </li>
+<li> Created a form which will open from the offer button and be displayed overlayed over the more property detail page</li>
+<li> Created routes to handle the submission of the form </li>
+<li> Created an endpoint to store the offer into the database </li>
+</ul>  
 
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
 <td> 
@@ -181,14 +187,7 @@ Submit an Offer to Buy a Property: <ul>
 <li> Implemented functionality to accept or reject offers submitted by homebuyers/renters, updating the request status accordingly. </li>
 <li> Provided clear and informative messages for users in case the offer is already accepted or rejected. </li>
 
-<tr> <th> Matthew Thomas Pompeo (40263242) </th> 
-<td>
-<ul> 
-<li> Created an offer button on the more property detail page </li>
-<li> Created a form which will open from the offer button and be displayed overlayed over the more property detail page</li>
-<li> Created routes to handle the submission of the form </li>
-<li> Created an endpoint to store the offer into the database </li>
-</ul> 
+
 
 </table>
 
