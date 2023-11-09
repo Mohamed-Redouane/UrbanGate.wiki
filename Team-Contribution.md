@@ -184,9 +184,10 @@ Submit an Offer to Buy a Property: <ul>
 <tr> <th> Matthew Thomas Pompeo (40263242) </th> 
 <td>
 <ul> 
-<li> Make an offer button to open a form (frontend) </li>
-<li> Alert on submit of form (frontend) </li>
-<li> Adding the offer to the database via endpoint (backend) </li>
+<li> Created an offer button on the more property detail page </li>
+<li> Created a form which will open from the offer button and be displayed overlayed over the more property detail page</li>
+<li> Created routes to handle the submission of the form </li>
+<li> Created an endpoint to store the offer into the database </li>
 </ul> 
 
 </table>
