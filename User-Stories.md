@@ -180,20 +180,17 @@ Task Breakdown:
 * Create the logic behind the calculations to get the monthly payment.
 * Display a message with the monthly payment.
 
-# Visit Request and Offers Display
-As a buyer/renter, I want to be able to see a list of my visit requests and offers made so that I can efficiently review them and know if they are pending, accepted, or rejected. 
+# Favourite Wishlist
+As a buyer/renter/broker, I want to be able to create a wishlist of my favourite properties so that I can easily keep track of the ones I'm interested in.
 
 Acceptance Criteria:
-* When I am a buyer/renter, a list of my visit requests and offers made should be displayed.
-* In each visit request and offer made, the status of the request and offer should be displayed (pending, accepted, rejected).
-* If a broker did not accept not reject an offer/visit request, the status should be pending. 
-* If a broker updates the status of an offer/visit request, the status should also be updated in the buyer/renter profile. 
-* When I am a guest user, a message should be displayed to prompt the user to log in in order to display any visit requests or offers made. 
+* When I am a buyer/renter/broker, I want to have the option to favourite a property.
+* When I am a guest user, I do not have the option to favourite a property. 
+* If I have an account, I want the ability to display the properties that I have favourited previously.
 
 Task Breakdown: 
-* Create a page for guest user to prompt them into logging in to look at their offers/visit requests made (if any).
-* Display a message if there are no offers/visit requests made by the buyer/renter.
-* Create a template of offer to be displayed for the buyer/renter.
-* Display all the offers made by the buyer/renter. 
-* Create a template of visit request to be displayed for the buyer/renter.
-* Display all the visit requests made by the buyer/renter.
+* Create a button (heart or star shaped) on each house template.
+* The favourite button only appears if the user is signed in. 
+* When clicking on the button, the property will be marked as favourited to that account.
+* When clicking on "My Favourites", the favourited properties linked to the account are displayed.
+* Create a page display when there are no favourited properties. 
