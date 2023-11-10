@@ -105,15 +105,10 @@
 <tr><td>Display a message with the monthly payment once button calculate is clicked</td><td>2</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
 </tr>
 
-<tr><td rowspan="6">Visit Request and Offers Display for Buyer/Renter</td>
-<td>Create a page for guest user to prompt them into logging in to look at their offers/visit requests made (if any).</td><td>2</td><td>medium</td><td>low</td><td>My-Linh</td>
-<tr><td>Display a message if there are no offers/visit requests made by the buyer/renter.</td><td>2</td><td>medium</td><td>low</td><td>Matt</td></tr>
-<tr><td>Create a template of offer to be displayed for the buyer/renter.</td><td>2</td><td>medium</td><td>low</td><td>Tanzir</td></tr>
-<tr><td>Display all the offers made by the buyer/renter.</td><td>3</td><td>medium</td><td>medium</td><td>Anthony</td></tr>
-<tr><td>Create a template of visit request to be displayed for the buyer/renter.</td><td>2</td><td>medium</td><td>low</td><td>Mohammed</td></tr>
-<tr><td>Display all the visit requests made by the buyer/renter.</td><td>3</td><td>medium</td><td>medium</td><td>Tanzir</td></tr>
-</tr>
-
-<tr><td rowspan="1">Visit Request Management</td>
-<td>Create template for each visit request for Broker page</td><td>2</td><td>medium</td><td>low</td><td>Matt</td>
+<tr><td rowspan="5">Favourite Wishlist</td>
+<td>Create a button (heart or star shaped) on each house template.</td><td>2</td><td>medium</td><td>low</td><td>My-Linh</td>
+<tr><td>The favourite button only appears if the user is signed in.</td><td>2</td><td>medium</td><td>low</td><td>Matt</td></tr>
+<tr><td>When clicking on the button, the property will be marked as favourited to that account.</td><td>2</td><td>medium</td><td>low</td><td>Tanzir</td></tr>
+<tr><td>Create a page display when there are no favourited properties.</td><td>3</td><td>medium</td><td>medium</td><td>Anthony</td></tr>
+<tr><td>When clicking on "My Favourites", the favourited properties linked to the account are displayed.</td><td>2</td><td>medium</td><td>low</td><td>Mohammed</td></tr>
 </tr>
