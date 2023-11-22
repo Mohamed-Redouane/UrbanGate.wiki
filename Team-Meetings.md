@@ -239,8 +239,8 @@ Total time: 30 min
 * The feature of accepting and rejecting the offers has been implemented. The front end still needs to be worked on. The feature of accepting/rejecting offers works the same as the visit requests. 
 * For next meeting with the TA, Anthony will try to implement the testing and My-Linh will do the planning for Sprint 4.
 
- # Meeting 21 (Online)
-> _(November 7th, 2023)_ <br>
+ # Meeting 22 (Online)
+> _(November 21st, 2023)_ <br>
 > _All members present_
 
 * Anthony has implemented the Favorite Wishlist User Story properly. 
