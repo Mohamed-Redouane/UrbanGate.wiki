@@ -238,3 +238,12 @@ Total time: 30 min
 * The feature of accepting and rejecting the visit requests has been implemented. The front end still needs to be worked on. The visit requests are displayed only on the brokers profile and only them have access to accept/reject. If the request is accepted once, and the broker continues to click on accept, it displays a message that it cannot be accepted more than once. If the request is rejected once, and the broker continues to click on reject, it displays a message that it cannot be rejected more than once. If the request is accepted, the broker can still decide to reject after accepting. The status of the visit request is displayed on the visit request template. 
 * The feature of accepting and rejecting the offers has been implemented. The front end still needs to be worked on. The feature of accepting/rejecting offers works the same as the visit requests. 
 * For next meeting with the TA, Anthony will try to implement the testing and My-Linh will do the planning for Sprint 4.
+
+ # Meeting 21 (Online)
+> _(November 7th, 2023)_ <br>
+> _All members present_
+
+* Anthony has implemented the Favorite Wishlist User Story properly. 
+* Mohammed has implemented part of the testing. It is not complete yet. He has also worked on the deployment (Used Firebase for the Front end & Railway for the Backend). The pull request for the deployment will be the last thing to merge. 
+* My-Linh has worked on the responsiveness of the About page, has fixed the modal calculator and the broker's template.
+* The only thing left is to search and repair software bugs using an automatic tool. 
