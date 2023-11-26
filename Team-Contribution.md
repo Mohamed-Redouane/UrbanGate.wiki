@@ -208,7 +208,8 @@ Submit an Offer to Buy a Property: <ul>
 <td> New feature:
 <ul> 
 <li> Worked on the 'save to favorites' feature </li>
-<li> Worked on the 'save to favorites' feature </li>
+<li> Homebuyers see a star at the bottom of the property which allows them to save a house to their favorites </li>
+<li> Clicking the star again will remove that property from favorites </li>
 </ul>
 
 
