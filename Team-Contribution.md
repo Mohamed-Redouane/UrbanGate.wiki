@@ -200,5 +200,47 @@ Submit an Offer to Buy a Property: <ul>
 
 </table>
 
-
 # Sprint 4
+<table>
+<tr> <th> Person </th><th> Worked on </th></tr>
+
+<tr> <th> Anthony El-Khoury (40262893)</th> 
+<td>
+<ul> 
+<li>  </li>
+</ul>
+
+
+<tr> <th> Matthew Thomas Pompeo (40263242) </th> 
+<td>
+<ul> 
+<li>  </li>
+</ul>  
+
+<tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
+<td> 
+<ul> 
+<li> </li>
+</ul> 
+
+
+<tr> <th> Azmi Abidi (40248132) </th> 
+<td> 
+<ul> 
+<li> </li>
+</ul> 
+
+<tr> <th> Tanzir Hoque (40210275)</th> 
+<td> 
+<ul> 
+<li> </li>
+</ul> 
+
+
+<tr> <th> Mohamed Nemroud (40153847)</th> 
+<td> 
+<ul> 
+<li> </li>
+</ul> 
+
+</table>
