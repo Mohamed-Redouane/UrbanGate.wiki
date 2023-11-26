@@ -223,7 +223,9 @@ Submit an Offer to Buy a Property: <ul>
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
 <td> 
 <ul> 
-<li> </li>
+<li> Fixed the responsiveness of About page </li>
+<li> Meeting Minutes </li>
+<li> Fixed the mortgage calculator </li>
 </ul> 
 
 
