@@ -216,7 +216,8 @@ Submit an Offer to Buy a Property: <ul>
 <tr> <th> Matthew Thomas Pompeo (40263242) </th> 
 <td>
 <ul> 
-<li>  </li>
+<li>  Added previously missing acceptance tests which evaluate functionality </li>
+<li> Linked the acceptance tests to the proper tag under the issues tab </li>
 </ul>  
 
 <tr> <th> Nguyen-My-Linh Tang (40229505)</th> 
