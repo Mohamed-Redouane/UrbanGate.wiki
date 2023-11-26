@@ -205,8 +205,9 @@ Submit an Offer to Buy a Property: <ul>
 <tr> <th> Person </th><th> Worked on </th></tr>
 
 <tr> <th> Anthony El-Khoury (40262893)</th> 
-<td>
+<td> New feature:
 <ul> 
+<li> Worked on the 'save to favorites' feature </li>
 <li> Worked on the 'save to favorites' feature </li>
 </ul>
 
