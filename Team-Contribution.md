@@ -229,7 +229,7 @@ Submit an Offer to Buy a Property: <ul>
 <tr> <th> Azmi Abidi (40248132) </th> 
 <td> 
 <ul> 
-<li> </li>
+<li> Worked on the acceptance tests</li>
 </ul> 
 
 <tr> <th> Tanzir Hoque (40210275)</th> 
