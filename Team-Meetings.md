@@ -247,3 +247,12 @@ Total time: 30 min
 * Mohammed has implemented part of the testing. It is not complete yet. He has also worked on the deployment (Used Firebase for the Front end & Railway for the Backend). The pull request for the deployment will be the last thing to merge. 
 * My-Linh has worked on the responsiveness of the About page, has fixed the modal calculator and the broker's template.
 * The only thing left is to search and repair software bugs using an automatic tool. 
+
+# Meeting 23 (Online)
+> _(November 26th, 2023)_ <br>
+> _All members present_
+
+* Pull requests have been reviewed all together and merged. In these request, deployment has been implemented by Mohammed and code refactoring has been done by Anthony.
+* Acceptance tests for Sprint 4 has also been written by Azmi.
+* Went over the guidelines of Sprint 4 and make sure everything was covered. Everything has been done but the team contribution and the evaluation forms. Those will be done separately before the deadline. 
+* Went over the project report and project presentation. We have decided to create an online document in order to work on it together.
