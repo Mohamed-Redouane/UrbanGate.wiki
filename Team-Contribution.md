@@ -245,8 +245,17 @@ Submit an Offer to Buy a Property: <ul>
 
 <tr> <th> Mohamed Nemroud (40153847)</th> 
 <td> 
-<ul> 
-<li> </li>
-</ul> 
+<br>
+Deployment: <ul>
+<li> Established a new backend repository for seamless deployment using Railway.</li>
+<li> Configured and set up Railway for the deployment processes. </li>
+<li> deployed the frontend utilizing Firebase infrastructure.</li>
+</ul>
+<br>
+
+Testing: <ul>
+<li> Conducted comprehensive testing for key endpoints including create user, check user, read property, read visit request, and search broker.</li>
+<li> Utilized `Jest` and `Supertest` to automated testing procedures. </li>
+<li> Configured Jest to support TypeScript, using `Babelrc` for efficient integration. </li>
 
 </table>
