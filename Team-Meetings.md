@@ -220,6 +220,8 @@ Total time: 30 min
 * This meeting was a short one with the TA. We showed our progress to the TA. We have incorporated the feature of Submitting an offer. The offer is successfully sent to the database & is also successfully fetched to be displayed in the Frontend. The frontend of this feature is still need to be worked on.
 * Moreover, we clarified on the "Offer Management" user story if it needed to be implemented for Sprint 3 since it was not explicitly said in the instructions of Sprint 3. We have concluded that this feature will be implemented since it should be the same with the visit requests.
 
+Total time: 40 min
+
  # Meeting 20 (Online)
 > _(November 5th, 2023)_ <br>
 > _All members present_
@@ -229,6 +231,7 @@ Total time: 30 min
 * Submit Offer feature works. However, the offers made to the properties are not displayed on the broker's page not the homebuyer/renter page. 
 * For the next meeting, Anthony & Matt will work on the testing; Mohammed finish the visit request management/offer management(accept/request); My-Linh & * Azmi will work on the front end (brokers/fix header/offers/visit request but the last two can only be implemented once the management feature is done). 
 
+Total time: 45 min
 
  # Meeting 21 (Online)
 > _(November 7th, 2023)_ <br>
@@ -239,6 +242,8 @@ Total time: 30 min
 * The feature of accepting and rejecting the offers has been implemented. The front end still needs to be worked on. The feature of accepting/rejecting offers works the same as the visit requests. 
 * For next meeting with the TA, Anthony will try to implement the testing and My-Linh will do the planning for Sprint 4.
 
+Total time: 30 min
+
  # Meeting 22 (Online)
 > _(November 21st, 2023)_ <br>
 > _All members present_
@@ -248,6 +253,8 @@ Total time: 30 min
 * My-Linh has worked on the responsiveness of the About page, has fixed the modal calculator and the broker's template.
 * The only thing left is to search and repair software bugs using an automatic tool. 
 
+Total time: 30 min
+
 # Meeting 23 (Online)
 > _(November 26th, 2023)_ <br>
 > _All members present_
@@ -256,3 +263,5 @@ Total time: 30 min
 * Acceptance tests for Sprint 4 has also been written by Azmi.
 * Went over the guidelines of Sprint 4 and make sure everything was covered. Everything has been done but the team contribution and the evaluation forms. Those will be done separately before the deadline. 
 * Went over the project report and project presentation. We have decided to create an online document in order to work on it together.
+
+Total time: 30 min
