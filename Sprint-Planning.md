@@ -75,10 +75,10 @@
 <th> Responsable </th>
 </tr>
 
-<tr><td rowspan="5">Offers Management </td><td>Create offers management page</td><td>2 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
-<tr><td>Display offers page to buyer/renter</td><td>2 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
-<tr><td>Display offers page to broker</td><td>2 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
-<tr><td>Accept/Reject Offer & Confirmation Prompt</td><td>2 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
+<tr><td rowspan="5">Offers Management </td><td>Create offers management page</td><td>6 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
+<tr><td>Display offers page to buyer/renter</td><td>5 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
+<tr><td>Display offers page to broker</td><td>5 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
+<tr><td>Accept/Reject Offer & Confirmation Prompt</td><td>5 </td><td>high</td><td>low</td><td>Mohamed</td></tr>
 <tr><td>Update status of offers</td><td>6 </td><td>high</td><td>medium </td><td>Mohamed</td></tr>
 
 
