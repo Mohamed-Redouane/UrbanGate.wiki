@@ -36,7 +36,7 @@
 <tr><td>Request sent to broker.</td><td>4</td><td>medium</td><td>high</td><td>Mohamed</td></tr>
 <tr><td>Display visit request on the broker's page.</td><td>6</td><td>medium</td><td>low</td><td>Azmi</td></tr>
 
-<tr><td rowspan="10">CRUD on properties</td><td>Have a "create property" button on the account page</td><td>2</td><td>high</td><td>medium</td><td>Mohammed</td></tr>
+<tr><td rowspan="10">CRUD on properties</td><td>Have a "create property" button on the account page</td><td>2</td><td>high</td><td>medium</td><td>Azmi</td></tr>
 <tr><td>Once clicked, the page will prompt for broker to enter information and pictures of property.</td><td>4</td><td>medium</td><td>high</td><td>Mohammed</td></tr>
 <tr><td>Property information saved in database.</td><td>5</td><td>high</td><td>high</td><td>Mohamed</td></tr>
 <tr><td>Have a "edit property" button, which will display information.</td><td>2</td><td>high</td><td>medium</td><td>Mohamed</td></tr>
@@ -44,7 +44,7 @@
 <tr><td>While on the editing property page, a "save"/"cancel" button need to be created.</td><td>3</td><td>high</td><td>high</td><td>Mohammed</td></tr>
 <tr><td>Clicking on "cancel" button will not save the edits in the database.</td><td>5</td><td>high</td><td>high</td><td>Mohamed</td></tr>
 <tr><td>Clicking on "save" button will save new edited information in the database.</td><td>5</td><td>high</td><td>high</td><td>Anthony</td></tr>
-<tr><td>Create a "delete" button.</td><td>2</td><td>medium</td><td>medium</td><td>Anthony</td></tr>
+<tr><td>Create a "delete" button.</td><td>2</td><td>medium</td><td>medium</td><td>Azmi</td></tr>
 <tr><td>Clicking on "delete" button will erase the property from the database.</td><td>6</td><td>high</td><td>high</td><td>Anthony</td></tr>
 
 <tr><td rowspan="11">CRUD on brokers</td><td>Have an "edit brokers" button on account page that can manage/delete broker information</td><td>2</td><td>high</td><td>medium</td><td>Azmi</td></tr>
@@ -56,7 +56,7 @@
 <tr><td>Clicking "Update broker" button will allow to change information about the broker.</td><td>5</td><td>high</td><td>high</td><td>Tanzir</td></tr>
 <tr><td>Create "save" button on update broker form will save new information in database.</td><td>5</td><td>high</td><td>high</td><td>Anthony</td></tr>
 <tr><td>Create "Cancel" button on the update broker form will erase all new information edited in the form.</td><td>2</td><td>medium</td><td>medium</td><td>Anthony</td></tr>
-<tr><td>Create "Delete broker" button.</td><td>2</td><td>medium</td><td>low</td><td>Anthony</td></tr>
+<tr><td>Create "Delete broker" button.</td><td>2</td><td>medium</td><td>low</td><td>Azmi</td></tr>
 <tr><td>Clicking on "delete broker" will erase the broker's information in the database.</td><td>6</td><td>high</td><td>high</td><td>Anthony</td></tr>
 
 </table>
