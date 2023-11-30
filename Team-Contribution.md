@@ -172,7 +172,7 @@ Search for Brokers: <ul>
 <li> Implementation of the ability to search for broker if homebuyer/renter </li>
 <li> Implementation of the search bar, button, and clear </li>
 <li> Implementation of the database lookup for all brokers matching search query </li> 
-<li> Display all brokers that math with the search query </li>    
+<li> Display all brokers that match with the search query </li>    
 </ul> 
 
 
