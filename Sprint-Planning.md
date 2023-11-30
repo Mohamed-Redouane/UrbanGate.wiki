@@ -120,6 +120,6 @@
 <tr><td rowspan="4">Favourite Wishlist</td>
 <td>Create a button (heart or star shaped) on each house template.</td><td>2</td><td>medium</td><td>low</td><td>Anthony</td>
 <tr><td>The favourite button only appears if the user is signed in.</td><td>2</td><td>medium</td><td>low</td><td>Anthony</td></tr>
-<tr><td>When clicking on the button, the property will be marked as favourited to that account.</td><td>2</td><td>medium</td><td>low</td><td>Anthony</td></tr>
+<tr><td>When clicking on the button, the property will be marked as favourited to that account.</td><td>4</td><td>medium</td><td>low</td><td>Anthony</td></tr>
 <tr><td>When clicking on "My Favourites", the favourited properties linked to the account are displayed.</td><td>2</td><td>medium</td><td>low</td><td>Anthony</td></tr>
 </tr>
