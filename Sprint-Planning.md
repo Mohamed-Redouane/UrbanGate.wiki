@@ -33,8 +33,8 @@
 
 <tr><td rowspan="5">Request Visits</td><td>On each property page, create a request visit button.</td><td>2</td><td>medium</td><td>low</td><td>Azmi</td></tr>
 <tr><td>When the button is clicked, a calendar system appears and user should be able to click on a date and submit.</td><td>6</td><td>medium</td><td>medium</td><td>Azmi</td></tr>
-<tr><td>Date is saved in the database.</td><td>4</td><td>high</td><td>high</td><td>Mohamed</td></tr>
-<tr><td>Request sent to broker.</td><td>4</td><td>medium</td><td>high</td><td>Mohamed</td></tr>
+<tr><td>Date is saved in the database.</td><td>6</td><td>high</td><td>high</td><td>Mohamed</td></tr>
+<tr><td>Request sent to broker.</td><td>6</td><td>medium</td><td>high</td><td>Mohamed</td></tr>
 <tr><td>Display visit request on the broker's page.</td><td>6</td><td>medium</td><td>low</td><td>Mohamed</td></tr>
 
 <tr><td rowspan="11">CRUD on properties</td><td>Have a "create property" button on the account page</td><td>2</td><td>high</td><td>medium</td><td>Matthew</td></tr>
@@ -43,7 +43,7 @@
 <tr><td>Have a "edit property" button, which will display information.</td><td>2</td><td>high</td><td>medium</td><td>Matthew</td></tr>
 <tr><td>When clicking "edit property" button, changes can be made.</td><td>6</td><td>medium</td><td>medium</td><td>Matthew</td></tr>
 <tr><td>While on the editing property page, a "save"/"cancel" button need to be created.</td><td>3</td><td>high</td><td>high</td><td>Matthew</td></tr>
-<tr><td>Clicking on "cancel" button will not save the edits in the database.</td><td>5</td><td>high</td><td>high</td><td>Matthew</td></tr>
+<tr><td>Clicking on "cancel" button will not save the edits in the database.</td><td>3</td><td>high</td><td>high</td><td>Matthew</td></tr>
 <tr><td>Clicking on "save" button will save new edited information in the database.</td><td>5</td><td>high</td><td>high</td><td>Matthew</td></tr>
 <tr><td>Create a "delete" button.</td><td>2</td><td>medium</td><td>medium</td><td>Matthew</td></tr>
 <tr><td>Clicking on "delete" button will erase the property from the database.</td><td>6</td><td>high</td><td>high</td><td>Matthew</td></tr>
