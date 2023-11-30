@@ -25,13 +25,13 @@
 <tr><td>Location filtering: Check-boxes</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
 <tr><td>Dimensions: Drop down</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
 <tr><td>Number of beds/baths: Clicker</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Type of property: Check-boxes</td><td>4</td><td>medium</td><td>low</td><td>Azmi</td></tr>
+<tr><td>Type of property: Check-boxes</td><td>5</td><td>medium</td><td>low</td><td>Azmi</td></tr>
 <tr><td>Display all the available properties</td><td>6</td><td>high</td><td>low</td><td>Tanzir, Anthony</td></tr>
 <tr><td>When clicking on a property, another page with more detailed information pops up such as more images, price, mortgage calculator (including a request button).</td><td>6</td><td>high</td><td>low</td><td>My-Linh, Matthew</td></tr>
 <tr><td>Full Page Template with More Detail each property should have.</td><td>6</td><td>high</td><td>low</td><td>My-Linh</td></tr>
 
 
-<tr><td rowspan="5">Request Visits</td><td>On each property page, create a request visit button.</td><td>2</td><td>medium</td><td>low</td><td>Azmi</td></tr>
+<tr><td rowspan="5">Request Visits</td><td>On each property page, create a request visit button.</td><td>3</td><td>medium</td><td>low</td><td>Azmi</td></tr>
 <tr><td>When the button is clicked, a calendar system appears and user should be able to click on a date and submit.</td><td>6</td><td>medium</td><td>medium</td><td>Azmi</td></tr>
 <tr><td>Date is saved in the database.</td><td>6</td><td>high</td><td>high</td><td>Mohamed</td></tr>
 <tr><td>Request sent to broker.</td><td>6</td><td>medium</td><td>high</td><td>Mohamed</td></tr>
@@ -112,9 +112,9 @@
 </tr>
 
 <tr><td rowspan="3">Mortgage Calculator</td>
-<td>Create a form with mortgage payment, interest rate & term to fill in.</td><td>2</td><td>medium</td><td>medium</td><td>My-Linh, Azmi</td>
-<tr><td>Create the logic behind the calculations to get the monthly payment.</td><td>4</td><td>low</td><td>medium</td><td>My-Linh, Azmi</td></tr>
-<tr><td>Display a message with the monthly payment once button calculate is clicked</td><td>2</td><td>medium</td><td>low</td><td>My-Linh, Azmi</td></tr>
+<td>Create a form with mortgage payment, interest rate & term to fill in.</td><td>5</td><td>medium</td><td>medium</td><td>My-Linh, Azmi</td>
+<tr><td>Create the logic behind the calculations to get the monthly payment.</td><td>5</td><td>low</td><td>medium</td><td>My-Linh, Azmi</td></tr>
+<tr><td>Display a message with the monthly payment once button calculate is clicked</td><td>5</td><td>medium</td><td>low</td><td>My-Linh, Azmi</td></tr>
 </tr>
 
 <tr><td rowspan="4">Favourite Wishlist</td>
