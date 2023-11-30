@@ -21,10 +21,10 @@
 
 <tr><td rowspan="10">Search for properties</td><td>Create the little square templates for each property for the home page </td><td>4</td><td>high</td><td>low</td><td>My-Linh</td></tr>
 <tr><td>Find the filtered properties in the database </td><td>6</td><td>high</td><td>low</td><td>Anthony</td></tr>
-<tr><td>Price filtering: Slider </td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Location filtering: Check-boxes</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Dimensions: Drop down</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
-<tr><td>Number of beds/baths: Clicker</td><td>4</td><td>medium</td><td>low</td><td>My-Linh</td></tr>
+<tr><td>Price filtering: Slider </td><td>4</td><td>medium</td><td>low</td><td>My-Linh, Azmi</td></tr>
+<tr><td>Location filtering: Check-boxes</td><td>4</td><td>medium</td><td>low</td><td>My-Linh, Azmi</td></tr>
+<tr><td>Dimensions: Drop down</td><td>4</td><td>medium</td><td>low</td><td>My-Linh, Azmi</td></tr>
+<tr><td>Number of beds/baths: Clicker</td><td>4</td><td>medium</td><td>low</td><td>My-Linh, Azmi</td></tr>
 <tr><td>Type of property: Check-boxes</td><td>5</td><td>medium</td><td>low</td><td>Azmi</td></tr>
 <tr><td>Display all the available properties</td><td>6</td><td>high</td><td>low</td><td>Tanzir, Anthony</td></tr>
 <tr><td>When clicking on a property, another page with more detailed information pops up such as more images, price, mortgage calculator (including a request button).</td><td>6</td><td>high</td><td>low</td><td>My-Linh, Matthew</td></tr>
