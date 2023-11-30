@@ -51,7 +51,7 @@
 
 <tr><td rowspan="11">CRUD on brokers</td><td>Have an "edit brokers" button on account page that can manage/delete broker information</td><td>2</td><td>high</td><td>medium</td><td>Anthony, Tanzir</td></tr>
 <tr><td>Clicking "edit brokers" leads to a new page with a listing of all brokers.</td><td>4</td><td>medium</td><td>high</td><td>Anthony, Tanzir</td></tr>
-<tr><td>Create "Create broker" button.</td><td>5</td><td>high</td><td>high</td><td>Matthew</td></tr>
+<tr><td>Create "Create broker" button.</td><td>2</td><td>high</td><td>high</td><td>Matthew</td></tr>
 <tr><td>Clicking on "create broker" button will pop a new form to fill (email, name, password).</td><td>2</td><td>high</td><td>medium</td><td>Matthew</td></tr>
 <tr><td>Data on new broker is saved in database.</td><td>6</td><td>medium</td><td>medium</td><td>Tanzir, Anthony</td></tr>
 <tr><td>Create "Update broker" button.</td><td>3</td><td>high</td><td>high</td><td>Anthony, Tanzir</td></tr>
